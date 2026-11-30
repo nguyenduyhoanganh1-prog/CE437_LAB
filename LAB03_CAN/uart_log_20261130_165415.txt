@@ -1,0 +1,1208 @@
+[16:54:16.649] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:54:16.649] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:54:16.649] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:16.649] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:17.632] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:54:17.632] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:17.632] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:17.632] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:18.614] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:54:18.617] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:54:18.617] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:18.617] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:19.580] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:54:19.580] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:19.580] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:19.580] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:20.580] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:54:20.580] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:20.580] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:20.580] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:21.561] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:54:21.561] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:54:21.561] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:21.662] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:22.642] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:54:22.642] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:22.642] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:22.642] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:23.595] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:54:23.595] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:23.595] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:23.595] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:24.581] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:54:24.581] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:24.581] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:24.581] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:25.661] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:54:25.661] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:25.661] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:25.661] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:26.663] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:54:26.663] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:26.663] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:26.663] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:27.635] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:54:27.635] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:27.635] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:27.635] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:28.591] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:54:28.591] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:28.591] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:28.591] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:29.588] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:54:29.588] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:29.588] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:29.588] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:30.587] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:54:30.587] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:30.587] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:30.587] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:31.562] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:54:31.562] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:31.562] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:31.670] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:32.640] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:54:32.640] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:32.640] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:32.640] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:33.602] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:54:33.602] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:33.602] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:33.603] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:34.570] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:54:34.570] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:34.570] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:34.570] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:35.631] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:54:35.631] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:35.632] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:35.632] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:36.623] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:54:36.623] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:36.623] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:36.623] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:37.609] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:54:37.609] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:37.609] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:37.609] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:38.581] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:54:38.581] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:38.581] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:38.581] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:39.562] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:54:39.562] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:39.562] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:39.675] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:40.663] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:54:40.663] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:40.663] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:40.663] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:41.635] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:54:41.635] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:41.635] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:41.635] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:42.658] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:54:42.658] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:42.658] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:42.658] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:43.656] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:54:43.656] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:43.656] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:43.656] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:44.615] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:54:44.615] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:44.615] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:44.615] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:45.568] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:54:45.568] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:45.568] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:45.568] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:46.616] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:54:46.616] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:46.616] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:46.616] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:47.584] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:54:47.584] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:47.584] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:47.584] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:48.649] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:54:48.649] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:48.649] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:48.649] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:49.638] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:54:49.638] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-10us
+[16:54:49.638] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:49.638] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:50.599] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:54:50.599] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:50.599] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:50.599] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:51.593] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:54:51.593] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:51.593] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:51.593] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:52.592] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:54:52.592] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:52.592] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:52.592] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:53.609] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:54:53.609] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:53.609] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:53.609] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:54.611] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:54:54.611] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:54.611] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:54.611] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:55.614] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:54:55.614] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:55.614] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:55.614] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:56.582] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:54:56.582] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:56.582] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:56.582] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:57.665] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:54:57.665] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:54:57.665] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:57.665] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:58.586] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:54:58.586] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:54:58.586] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:58.586] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:54:59.564] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:54:59.564] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-6us
+[16:54:59.564] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:54:59.679] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:55:00.646] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:00.646] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+8us
+[16:55:00.646] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:00.646] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:55:01.631] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:01.631] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:01.631] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:01.631] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:55:02.583] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:55:02.583] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:02.583] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:02.583] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:55:03.664] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:03.664] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:03.664] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:03.664] [STAT] rx_err=1 tx_err=139144 overrun=0 bus_off=2
+[16:55:04.000] [BOOT] CAN1 practice / CAN2 verify | UART 115200-8-N-1
+[16:55:04.114] [CAN] bitrate=500k standard=11bit mode=normal CAN1=OK CAN2=OK
+[16:55:04.114] [INFO] type HELP for commands
+[16:55:04.114] [RX] CAN1 id=0x0A2 waiting
+[16:55:04.114] [TX] CAN1 id=0x012 waiting
+[16:55:04.114] [ACK] CAN2 id=0x012 waiting
+[16:55:04.114] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:04.114] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:04.900] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:05.001] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:05.001] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:05.001] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:05.992] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:55:05.992] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:55:05.992] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:05.992] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:06.964] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:55:06.964] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:06.964] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:06.964] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:07.914] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:55:07.914] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:07.914] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:07.914] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:08.998] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:55:08.998] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:08.998] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:08.998] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:09.967] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:09.967] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:09.967] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:09.967] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:10.976] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:10.976] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:10.976] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:10.976] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:11.962] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:55:11.962] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:11.962] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:11.962] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:12.946] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:12.946] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:12.946] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:12.946] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:13.901] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:55:14.002] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:14.002] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:14.002] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:14.931] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:55:14.931] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:14.931] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:14.931] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:15.933] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:55:15.933] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:15.933] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:15.933] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:16.983] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:55:16.984] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:16.984] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:16.984] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:17.966] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:17.966] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:17.966] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:17.966] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:18.982] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:18.982] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:55:18.982] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:18.982] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:19.967] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:55:19.967] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:19.967] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:19.967] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:20.933] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:20.933] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:20.933] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:20.933] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:21.903] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:55:21.903] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:22.013] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:22.013] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:23.001] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:55:23.001] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:23.001] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:23.001] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:24.002] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:55:24.002] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:24.002] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:24.002] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:24.979] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:55:24.979] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:24.979] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:24.979] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:25.941] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:25.941] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:25.941] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:25.941] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:26.998] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:26.998] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:26.998] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:26.998] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:27.979] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:55:27.979] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:55:27.979] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:27.979] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:28.984] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:28.984] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:28.984] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:28.984] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:29.966] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:55:29.966] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:29.966] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:29.966] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:30.932] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:55:30.932] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+4us
+[16:55:30.932] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:30.932] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:31.903] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:55:31.903] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:32.017] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:32.017] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:32.907] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:55:32.907] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:32.907] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:33.025] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:33.909] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:33.909] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:33.909] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:34.011] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:34.909] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:34.909] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:34.909] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:35.015] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:35.987] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:55:35.987] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:35.987] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:35.987] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:36.948] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:36.948] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:36.948] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:36.948] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:37.985] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:55:37.985] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:37.985] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:37.985] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:38.954] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:55:38.955] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:38.955] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:38.955] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:39.958] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:55:39.958] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:39.958] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:39.958] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:40.944] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:55:40.944] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:40.944] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:40.944] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:41.898] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:42.002] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:42.002] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:42.002] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:42.975] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:42.975] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+10us
+[16:55:42.975] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:42.975] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:43.982] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:55:43.982] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:43.982] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:43.982] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:44.945] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:44.945] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:44.945] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:44.945] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:46.001] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:55:46.001] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:46.001] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:46.001] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:46.935] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:55:46.935] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:46.935] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:46.935] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:47.910] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:55:47.910] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+14us
+[16:55:47.910] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:48.017] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:48.996] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:55:48.996] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:48.996] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:48.996] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:49.953] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:49.953] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:55:49.953] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:49.953] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:50.900] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:51.003] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+10us
+[16:55:51.003] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:51.003] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:51.964] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:55:51.964] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:51.964] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:51.964] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:52.920] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:55:52.920] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:52.920] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:52.920] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:53.902] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:55:54.002] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:54.002] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:54.002] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:54.935] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:55:54.935] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:55:54.935] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:54.935] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:55.990] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:55:55.990] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:55.990] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:55.990] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:56.933] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:55:56.933] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:55:56.933] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:56.933] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:57.983] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:55:57.983] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:57.983] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:57.983] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:55:58.935] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:55:58.935] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:55:58.935] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:55:58.935] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:00.002] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:56:00.002] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:00.002] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:00.002] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:00.951] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:56:00.951] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:00.951] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:00.951] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:01.987] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:56:01.987] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:56:01.987] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:01.987] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:02.953] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:56:02.953] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:02.953] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:02.953] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:03.928] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:56:03.928] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:03.928] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:03.928] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:04.916] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:56:04.916] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:04.916] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:04.916] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:05.911] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:56:05.911] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:05.911] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:05.911] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:06.966] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:56:06.966] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:06.966] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:06.966] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:07.940] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:56:07.940] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:07.940] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:07.940] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:08.922] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:56:08.922] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:08.922] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:08.922] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:09.032] >>> STATUS
+[16:56:09.139] STATUS
+[16:56:09.139] [STATUS] uptime=65s crc_fault=OFF
+[16:56:09.139] [STATUS] CAN1 state=ACTIVE rx=3257 tx=1303 dropped=0 overrun=0 rejected=0
+[16:56:09.139] [STATUS] CAN1 tx_err=0 bus_err=0 bus_off=0 tec=0 rec=0
+[16:56:09.139] [STATUS] CAN2 state=ACTIVE rx=1303 tx=3257 dropped=0 overrun=0 rejected=0
+[16:56:09.139] [STATUS] CAN2 tx_err=0 bus_err=0 bus_off=0 tec=0 rec=0
+[16:56:09.139] [STATUS] app req_rx=3257 rsp_rx=1303 gaps=0 repeats=0 missed=0
+[16:56:09.140] [STATUS] app sum_err=0 crc_err=0 bad=0 skipped=0
+[16:56:09.140] [STATUS] jitter n=1302 last=-6us min=-12us max=+14us over_1ms=0
+[16:56:09.140] [STATUS] 0x0A2=12 34 ctr=8 0x012=12 34 46 00 00 00 00 CE
+[16:56:09.140] [STATUS] uart tx_err=0 rx_err=0 rx_dropped=0
+[16:56:09.140] [STATUS] trace=OFF dropped=0
+[16:56:09.140] [REC] CAN1 recovery=OK attempts=0/5 recovered=0
+[16:56:09.140] [REC] CAN2 recovery=OK attempts=0/5 recovered=0
+[16:56:09.969] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:56:09.969] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:09.969] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:09.969] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:10.951] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:56:10.951] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:10.951] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:10.951] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:11.916] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:56:11.916] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:11.916] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:11.916] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:12.965] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:56:12.965] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:12.965] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:12.965] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:13.068] >>> SET 0x12 0x34
+[16:56:13.180] SET 0x12 0x34
+[16:56:13.180] [OK] SET b0=0x12 b1=0x34
+[16:56:13.940] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:56:13.940] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:13.940] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:13.940] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:14.903] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:56:14.903] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:56:15.020] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:15.020] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:15.984] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:56:15.984] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:15.984] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:15.984] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:16.974] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:56:16.974] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:16.974] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:16.974] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:17.082] >>> SET 0xFF 0x02
+[16:56:17.185] SET 0xFF 0x02
+[16:56:17.186] [OK] SET b0=0xFF b1=0x02
+[16:56:17.963] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0x3 gap=OK
+[16:56:17.963] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=+0us
+[16:56:17.963] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:17.963] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:18.927] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0x5 gap=OK
+[16:56:18.927] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=-2us
+[16:56:18.927] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:18.927] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:19.898] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0x7 gap=OK
+[16:56:20.010] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=-2us
+[16:56:20.010] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:20.010] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:20.996] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0x9 gap=OK
+[16:56:20.996] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=+9us
+[16:56:20.996] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:20.996] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:21.100] >>> SET 256 1
+[16:56:21.202] SET 256 1
+[16:56:21.203] [ERR] value must be 0..255 or 0x00..0xFF
+[16:56:21.966] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0xB gap=OK
+[16:56:21.966] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=-3us
+[16:56:21.966] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:21.966] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:22.935] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0xD gap=OK
+[16:56:22.935] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=+0us
+[16:56:22.935] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:22.935] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:23.919] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0xF gap=OK
+[16:56:23.919] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=+12us
+[16:56:23.919] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:23.919] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:24.137] >>> SET 0x12
+[16:56:24.252] SET 0x12
+[16:56:24.252] [ERR] wrong arguments, type HELP
+[16:56:24.911] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0x1 gap=OK
+[16:56:24.911] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=-2us
+[16:56:24.911] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:24.911] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:25.992] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0x3 gap=OK
+[16:56:25.992] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=-2us
+[16:56:25.992] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:25.992] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:26.969] [RX] CAN1 id=0x0A2 dlc=8 b0=0xFF b1=0x02 ctr=0x5 gap=OK
+[16:56:26.969] [TX] CAN1 id=0x012 cycle=50ms b2=0x01 crc=0x19 jitter=-2us
+[16:56:26.969] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:26.969] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:27.186] >>> SET 0x12 0x34
+[16:56:27.300] SET 0x12 0x34
+[16:56:27.300] [OK] SET b0=0x12 b1=0x34
+[16:56:27.959] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:56:27.959] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:27.959] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:27.959] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:28.945] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:56:28.945] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:56:28.945] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:28.945] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:29.930] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:56:29.930] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:29.930] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:29.930] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:30.918] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:56:30.918] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:30.918] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:30.918] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:31.237] >>> TEST CTR SKIP 3
+[16:56:31.349] TEST CTR SKIP 3
+[16:56:31.349] [OK] TEST CTR
+[16:56:31.349] [EVT] CAN1 counter gaps=1 repeats=0 missed=3
+[16:56:31.986] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:56:31.986] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:31.986] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:31.986] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:32.986] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:56:32.986] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:32.986] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:32.986] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:33.936] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:56:33.936] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:33.936] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:33.936] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:34.993] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:56:34.993] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:34.993] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:34.993] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:35.319] >>> TEST CTR REPEAT
+[16:56:35.430] TEST CTR REPEAT
+[16:56:35.430] [OK] TEST CTR
+[16:56:35.430] [EVT] CAN1 counter gaps=1 repeats=1 missed=3
+[16:56:35.991] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:56:35.991] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:56:35.991] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:35.991] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:36.949] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:56:36.949] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:36.949] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:36.949] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:38.000] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:56:38.000] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:38.000] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:38.000] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:38.972] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:56:38.972] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:38.972] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:38.972] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:39.399] >>> TEST CTR LOSE 4
+[16:56:39.502] TEST CTR LOSE 4
+[16:56:39.502] [OK] TEST CTR
+[16:56:39.502] [EVT] CAN1 counter gaps=2 repeats=1 missed=7
+[16:56:39.923] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:56:39.923] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:39.923] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:39.923] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:40.994] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:56:40.994] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:56:40.994] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:40.994] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:41.938] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:56:41.938] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:41.938] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:41.938] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:42.902] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:56:42.902] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:43.005] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:43.005] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:43.422] >>> TEST CTR LOSE 16
+[16:56:43.524] TEST CTR LOSE 16
+[16:56:43.524] [OK] TEST CTR
+[16:56:43.638] [EVT] timeout 0x0A2=YES 0x012=NO
+[16:56:43.855] [EVT] timeout 0x0A2=NO 0x012=NO
+[16:56:43.955] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:56:43.955] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:43.955] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:43.955] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:44.943] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:56:44.943] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:44.943] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:44.943] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:45.917] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:56:45.917] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:45.917] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:45.917] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:46.990] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:56:46.990] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:46.990] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:46.990] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:47.425] >>> TEST CRC ON
+[16:56:47.525] TEST CRC ON
+[16:56:47.525] [OK] TEST CRC fault=ON
+[16:56:47.525] [ACK] CAN2 id=0x012 sum=OK crc=ERR app=ERR
+[16:56:47.970] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:56:47.970] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0x31 jitter=+0us
+[16:56:47.970] [ACK] CAN2 id=0x012 sum=OK crc=ERR app=ERR
+[16:56:47.970] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:48.940] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:56:48.940] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0x31 jitter=-6us
+[16:56:48.940] [ACK] CAN2 id=0x012 sum=OK crc=ERR app=ERR
+[16:56:48.940] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:49.985] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:56:49.985] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0x31 jitter=+0us
+[16:56:49.985] [ACK] CAN2 id=0x012 sum=OK crc=ERR app=ERR
+[16:56:49.985] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:50.961] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x7 gap=OK
+[16:56:50.961] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0x31 jitter=+0us
+[16:56:50.961] [ACK] CAN2 id=0x012 sum=OK crc=ERR app=ERR
+[16:56:50.961] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:51.948] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x9 gap=OK
+[16:56:51.948] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0x31 jitter=-2us
+[16:56:51.948] [ACK] CAN2 id=0x012 sum=OK crc=ERR app=ERR
+[16:56:51.948] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:52.921] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:56:52.921] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0x31 jitter=+12us
+[16:56:52.921] [ACK] CAN2 id=0x012 sum=OK crc=ERR app=ERR
+[16:56:52.921] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:53.486] >>> TEST CRC OFF
+[16:56:53.598] TEST CRC OFF
+[16:56:53.598] [OK] TEST CRC fault=OFF
+[16:56:53.598] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:53.920] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xD gap=OK
+[16:56:53.920] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-6us
+[16:56:53.920] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:53.920] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:54.905] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:56:54.905] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:56:54.905] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:55.008] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:55.972] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:56:55.972] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:55.972] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:55.972] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:56.938] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:56:56.939] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:56.939] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:56.939] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:57.499] >>> TEST ARB
+[16:56:57.605] TEST ARB
+[16:56:57.605] [OK] TEST ARB
+[16:56:57.605] [ARB] run=1 0x012 at +470us, 0x0A2 at +712us: PASS 0x012 won
+[16:56:57.938] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:56:57.938] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:56:57.938] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:57.938] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:58.899] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:56:59.011] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:56:59.011] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:59.011] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:56:59.996] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:56:59.996] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:56:59.996] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:56:59.996] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:00.983] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:57:00.983] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:00.983] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:00.983] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:01.518] >>> TEST ARB
+[16:57:01.619] TEST ARB
+[16:57:01.619] [OK] TEST ARB
+[16:57:01.621] [ARB] run=2 0x012 at +470us, 0x0A2 at +712us: PASS 0x012 won
+[16:57:01.937] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK
+[16:57:01.937] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:01.937] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:01.937] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:02.904] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x1 gap=OK
+[16:57:02.904] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:03.004] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:03.004] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:03.967] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x3 gap=OK
+[16:57:03.967] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:57:03.967] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:03.967] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:04.936] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK
+[16:57:04.936] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:57:04.936] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:04.936] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:05.569] >>> TEST ARB
+[16:57:05.686] TEST ARB
+[16:57:05.686] [OK] TEST ARB
+[16:57:05.686] [ARB] run=3 0x012 at +469us, 0x0A2 at +711us: PASS 0x012 won
+[16:57:05.910] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:57:05.910] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:05.910] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:05.910] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:06.987] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:57:06.987] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:06.987] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:06.987] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:07.971] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:57:07.971] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:07.971] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:07.971] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:08.917] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:57:08.917] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:08.917] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:08.917] [STAT] rx_err=0 tx_err=0 overrun=0 bus_off=0
+[16:57:09.655] >>> TEST HOLD
+[16:57:09.757] TEST HOLD
+[16:57:09.757] [OK] TEST HOLD CAN1 reception paused
+[16:57:09.757] [EVT] timeout 0x0A2=YES 0x012=NO
+[16:57:09.871] [EVT] CAN1 counter gaps=3 repeats=1 missed=9
+[16:57:09.871] [EVT] timeout 0x0A2=NO 0x012=NO
+[16:57:09.986] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:57:09.986] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:09.986] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:09.986] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:10.959] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:57:10.959] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:10.959] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:10.959] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:11.938] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:57:11.938] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:57:11.938] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:11.938] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:12.905] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:57:12.905] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+4us
+[16:57:12.905] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:13.023] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:13.674] >>> TRACE ON
+[16:57:13.784] TRACE ON
+[16:57:13.784] [OK] TRACE ON
+[16:57:13.784] [TRACE] t=0us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=0us
+[16:57:13.784] [TRACE] t=244us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=0us
+[16:57:13.784] [TRACE] t=19992us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=19748us
+[16:57:13.784] [TRACE] t=40000us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20008us
+[16:57:13.784] [TRACE] t=50006us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:13.784] [TRACE] t=59994us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19994us
+[16:57:13.784] [TRACE] t=79994us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20000us
+[16:57:13.888] [TRACE] t=99998us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49992us
+[16:57:13.888] [TRACE] t=100240us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=20246us
+[16:57:13.888] [TRACE] t=120002us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=19762us
+[16:57:13.888] [TRACE] t=139993us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19991us
+[16:57:13.888] [TRACE] t=150001us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50003us
+[16:57:13.888] [TRACE] t=159997us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20004us
+[16:57:13.888] [TRACE] t=179997us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=20000us
+[16:57:13.888] [TRACE] t=200007us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:13.988] [TRACE] t=200249us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20252us
+[16:57:13.988] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:57:13.988] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+6us
+[16:57:13.988] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:13.988] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:13.988] [TRACE] t=220001us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=19752us
+[16:57:13.988] [TRACE] t=239993us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=19992us
+[16:57:13.988] [TRACE] t=249999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49992us
+[16:57:13.988] [TRACE] t=259998us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=20005us
+[16:57:13.988] [TRACE] t=279996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19998us
+[16:57:13.988] [TRACE] t=300006us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50007us
+[16:57:14.091] [TRACE] t=300248us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20252us
+[16:57:14.091] [TRACE] t=319996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=19748us
+[16:57:14.091] [TRACE] t=339996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20000us
+[16:57:14.091] [TRACE] t=350004us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:14.091] [TRACE] t=359992us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19996us
+[16:57:14.091] [TRACE] t=380000us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20008us
+[16:57:14.091] [TRACE] t=399996us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49992us
+[16:57:14.192] [TRACE] t=400241us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20241us
+[16:57:14.192] [TRACE] t=419999us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19758us
+[16:57:14.192] [TRACE] t=440003us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20004us
+[16:57:14.192] [TRACE] t=450009us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50013us
+[16:57:14.192] [TRACE] t=459997us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19994us
+[16:57:14.192] [TRACE] t=479993us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=19996us
+[16:57:14.192] [TRACE] t=500003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:14.297] [TRACE] t=500240us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=20247us
+[16:57:14.297] [TRACE] t=519991us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=19751us
+[16:57:14.297] [TRACE] t=539994us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20003us
+[16:57:14.297] [TRACE] t=550002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49999us
+[16:57:14.297] [TRACE] t=559992us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=19998us
+[16:57:14.297] [TRACE] t=579996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=20004us
+[16:57:14.297] [TRACE] t=600008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:14.297] [TRACE] t=600250us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=20254us
+[16:57:14.405] [TRACE] t=619996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=19746us
+[16:57:14.405] [TRACE] t=639998us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20002us
+[16:57:14.405] [TRACE] t=650006us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:14.405] [TRACE] t=659994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=19996us
+[16:57:14.405] [TRACE] t=679989us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19995us
+[16:57:14.405] [TRACE] t=700001us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49995us
+[16:57:14.405] [TRACE] t=700245us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20256us
+[16:57:14.506] [TRACE] t=719991us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19746us
+[16:57:14.506] [TRACE] t=739995us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=20004us
+[16:57:14.506] [TRACE] t=750003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50002us
+[16:57:14.506] [TRACE] t=760005us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20010us
+[16:57:14.506] [TRACE] t=779989us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19984us
+[16:57:14.507] [TRACE] t=800008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:14.507] [TRACE] t=800249us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20260us
+[16:57:14.608] [TRACE] t=819990us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19741us
+[16:57:14.608] [TRACE] t=840000us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20010us
+[16:57:14.608] [TRACE] t=850008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50000us
+[16:57:14.608] [TRACE] t=859998us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=19998us
+[16:57:14.608] [TRACE] t=880000us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20002us
+[16:57:14.608] [TRACE] t=900002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:14.608] [TRACE] t=900242us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=20242us
+[16:57:14.608] [TRACE] t=920000us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19758us
+[16:57:14.708] [TRACE] t=939996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=19996us
+[16:57:14.709] [TRACE] t=950002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50000us
+[16:57:14.709] [TRACE] t=960000us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20004us
+[16:57:14.709] [TRACE] t=979991us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=19991us
+[16:57:14.709] [TRACE] t=1000003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50001us
+[16:57:14.709] [TRACE] t=1000247us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20256us
+[16:57:14.709] [TRACE] t=1020000us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19753us
+[16:57:14.821] [TRACE] t=1039997us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19997us
+[16:57:14.821] [TRACE] t=1050001us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:14.821] [TRACE] t=1059999us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=20002us
+[16:57:14.821] [TRACE] t=1080003us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20004us
+[16:57:14.821] [TRACE] t=1100005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50004us
+[16:57:14.821] [TRACE] t=1100247us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=20244us
+[16:57:14.821] [TRACE] t=1119990us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=19743us
+[16:57:14.922] [TRACE] t=1139996us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=20006us
+[16:57:14.922] [TRACE] t=1150004us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49999us
+[16:57:14.922] [TRACE] t=1159988us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=19992us
+[16:57:14.922] [TRACE] t=1179989us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20001us
+[16:57:14.922] [TRACE] t=1200009us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:14.922] [TRACE] t=1200254us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20265us
+[16:57:14.922] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:57:14.922] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+4us
+[16:57:14.922] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:14.922] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:14.922] [TRACE] t=1219996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19742us
+[16:57:15.023] [TRACE] t=1239989us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19993us
+[16:57:15.023] [TRACE] t=1249999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49990us
+[16:57:15.023] [TRACE] t=1259999us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20010us
+[16:57:15.023] [TRACE] t=1279995us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=19996us
+[16:57:15.023] [TRACE] t=1300005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:15.023] [TRACE] t=1300249us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20254us
+[16:57:15.023] [TRACE] t=1319993us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19744us
+[16:57:15.123] [TRACE] t=1339991us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19998us
+[16:57:15.123] [TRACE] t=1349999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:15.123] [TRACE] t=1360001us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20010us
+[16:57:15.123] [TRACE] t=1379996us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19995us
+[16:57:15.123] [TRACE] t=1400006us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50007us
+[16:57:15.123] [TRACE] t=1400252us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20256us
+[16:57:15.123] [TRACE] t=1419994us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19742us
+[16:57:15.240] [TRACE] t=1439992us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=19998us
+[16:57:15.240] [TRACE] t=1450002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49996us
+[16:57:15.240] [TRACE] t=1459988us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19996us
+[16:57:15.240] [TRACE] t=1479998us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20010us
+[16:57:15.240] [TRACE] t=1500008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:15.240] [TRACE] t=1500254us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20256us
+[16:57:15.240] [TRACE] t=1520000us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=19746us
+[16:57:15.240] [TRACE] t=1539993us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19993us
+[16:57:15.240] [TRACE] t=1550005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49997us
+[16:57:15.344] [TRACE] t=1559991us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19998us
+[16:57:15.344] [TRACE] t=1579999us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20008us
+[16:57:15.344] [TRACE] t=1599997us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49992us
+[16:57:15.344] [TRACE] t=1600241us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20242us
+[16:57:15.344] [TRACE] t=1619996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=19755us
+[16:57:15.344] [TRACE] t=1639997us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20001us
+[16:57:15.344] [TRACE] t=1650005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50008us
+[16:57:15.456] [TRACE] t=1659998us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20001us
+[16:57:15.456] [TRACE] t=1679994us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19996us
+[16:57:15.456] [TRACE] t=1700002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49997us
+[16:57:15.456] [TRACE] t=1700244us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=20250us
+[16:57:15.456] [TRACE] t=1719994us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=19750us
+[16:57:15.456] [TRACE] t=1739994us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=20000us
+[16:57:15.456] [TRACE] t=1750000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:15.456] [TRACE] t=1759998us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20004us
+[16:57:15.570] [TRACE] t=1779996us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19998us
+[16:57:15.570] [TRACE] t=1800006us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:15.570] [TRACE] t=1800248us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20252us
+[16:57:15.570] [TRACE] t=1819995us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=19747us
+[16:57:15.570] [TRACE] t=1840003us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20008us
+[16:57:15.570] [TRACE] t=1850005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49999us
+[16:57:15.570] [TRACE] t=1859987us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19984us
+[16:57:15.570] [TRACE] t=1879989us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=20002us
+[16:57:15.672] [TRACE] t=1900010us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:15.672] [TRACE] t=1900251us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20262us
+[16:57:15.672] [TRACE] t=1919995us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=19744us
+[16:57:15.672] [TRACE] t=1939990us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=19995us
+[16:57:15.672] [TRACE] t=1950008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:15.672] [TRACE] t=1959994us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20004us
+[16:57:15.672] [TRACE] t=1979994us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20000us
+[16:57:15.773] [TRACE] t=1999998us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49990us
+[16:57:15.773] [TRACE] t=2000242us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20248us
+[16:57:15.773] [TRACE] t=2019994us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19752us
+[16:57:15.773] [TRACE] t=2039989us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=19995us
+[16:57:15.773] [TRACE] t=2050008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50010us
+[16:57:15.773] [TRACE] t=2059992us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=20003us
+[16:57:15.773] [TRACE] t=2079993us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20001us
+[16:57:15.885] [TRACE] t=2099999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49991us
+[16:57:15.885] [TRACE] t=2100239us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=20246us
+[16:57:15.885] [TRACE] t=2119997us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=19758us
+[16:57:15.885] [TRACE] t=2139995us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=19998us
+[16:57:15.885] [TRACE] t=2149999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50000us
+[16:57:15.885] [TRACE] t=2159999us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20004us
+[16:57:15.885] [TRACE] t=2179993us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19994us
+[16:57:15.987] [TRACE] t=2200001us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50002us
+[16:57:15.987] [TRACE] t=2200243us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=20250us
+[16:57:15.987] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:57:15.987] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:57:15.987] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:15.987] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:15.987] [TRACE] t=2219994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=19751us
+[16:57:15.987] [TRACE] t=2239994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20000us
+[16:57:15.987] [TRACE] t=2249998us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49997us
+[16:57:15.987] [TRACE] t=2260000us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20006us
+[16:57:15.987] [TRACE] t=2279993us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19993us
+[16:57:16.090] [TRACE] t=2300004us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:16.090] [TRACE] t=2300248us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20255us
+[16:57:16.090] [TRACE] t=2319991us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19743us
+[16:57:16.090] [TRACE] t=2339990us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19999us
+[16:57:16.090] [TRACE] t=2350000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49996us
+[16:57:16.090] [TRACE] t=2360002us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20012us
+[16:57:16.090] [TRACE] t=2379993us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19991us
+[16:57:16.090] [TRACE] t=2400005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:16.204] [TRACE] t=2400247us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20254us
+[16:57:16.204] [TRACE] t=2419989us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19742us
+[16:57:16.204] [TRACE] t=2439989us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20000us
+[16:57:16.204] [TRACE] t=2449999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:16.204] [TRACE] t=2460003us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20014us
+[16:57:16.205] [TRACE] t=2479999us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=19996us
+[16:57:16.205] [TRACE] t=2500006us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50007us
+[16:57:16.205] [TRACE] t=2500245us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=20246us
+[16:57:16.306] [TRACE] t=2519994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19749us
+[16:57:16.306] [TRACE] t=2539992us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=19998us
+[16:57:16.306] [TRACE] t=2550002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49996us
+[16:57:16.306] [TRACE] t=2559990us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=19998us
+[16:57:16.306] [TRACE] t=2579998us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20008us
+[16:57:16.306] [TRACE] t=2600008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:16.306] [TRACE] t=2600252us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20254us
+[16:57:16.416] [TRACE] t=2619996us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19744us
+[16:57:16.416] [TRACE] t=2639995us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19999us
+[16:57:16.416] [TRACE] t=2650003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49995us
+[16:57:16.416] [TRACE] t=2659991us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19996us
+[16:57:16.416] [TRACE] t=2680003us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20012us
+[16:57:16.416] [TRACE] t=2699997us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:16.416] [TRACE] t=2700239us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=20236us
+[16:57:16.416] [TRACE] t=2719997us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=19758us
+[16:57:16.525] [TRACE] t=2739987us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19990us
+[16:57:16.525] [TRACE] t=2750009us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50012us
+[16:57:16.525] [TRACE] t=2759993us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20006us
+[16:57:16.525] [TRACE] t=2779995us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20002us
+[16:57:16.525] [TRACE] t=2800000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49991us
+[16:57:16.525] [TRACE] t=2800246us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20251us
+[16:57:16.525] [TRACE] t=2819996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19750us
+[16:57:16.640] [TRACE] t=2839992us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19996us
+[16:57:16.640] [TRACE] t=2849998us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:16.640] [TRACE] t=2859996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20004us
+[16:57:16.640] [TRACE] t=2879998us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20002us
+[16:57:16.640] [TRACE] t=2900002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50004us
+[16:57:16.640] [TRACE] t=2900246us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20248us
+[16:57:16.640] [TRACE] t=2920000us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19754us
+[16:57:16.640] [TRACE] t=2939997us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19997us
+[16:57:16.640] [TRACE] t=2950001us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49999us
+[16:57:16.741] [TRACE] t=2960001us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20004us
+[16:57:16.741] [TRACE] t=2979999us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19998us
+[16:57:16.741] [TRACE] t=3000005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50004us
+[16:57:16.741] [TRACE] t=3000251us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20252us
+[16:57:16.741] [TRACE] t=3019989us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19738us
+[16:57:16.741] [TRACE] t=3039997us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20008us
+[16:57:16.741] [TRACE] t=3050003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:16.853] [TRACE] t=3059988us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19991us
+[16:57:16.853] [TRACE] t=3079990us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20002us
+[16:57:16.853] [TRACE] t=3100008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:16.853] [TRACE] t=3100254us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20264us
+[16:57:16.853] [TRACE] t=3119996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=19742us
+[16:57:16.853] [TRACE] t=3139998us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=20002us
+[16:57:16.853] [TRACE] t=3150006us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:16.853] [TRACE] t=3159990us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19992us
+[16:57:16.956] [TRACE] t=3179990us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20000us
+[16:57:16.956] [TRACE] t=3200008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50002us
+[16:57:16.956] [TRACE] t=3200253us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20263us
+[16:57:16.956] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:57:16.956] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:57:16.956] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:16.956] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:16.956] [TRACE] t=3219991us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=19738us
+[16:57:16.956] [TRACE] t=3239991us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20000us
+[16:57:16.956] [TRACE] t=3249999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49991us
+[16:57:16.956] [TRACE] t=3260001us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20010us
+[16:57:17.057] [TRACE] t=3279994us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19993us
+[16:57:17.057] [TRACE] t=3300005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:17.057] [TRACE] t=3300247us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=20253us
+[16:57:17.057] [TRACE] t=3319997us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=19750us
+[16:57:17.057] [TRACE] t=3339998us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=20001us
+[16:57:17.057] [TRACE] t=3350008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50003us
+[16:57:17.057] [TRACE] t=3359994us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=19996us
+[16:57:17.173] [TRACE] t=3379988us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19994us
+[16:57:17.173] [TRACE] t=3400000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49992us
+[16:57:17.173] [TRACE] t=3400242us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=20254us
+[16:57:17.173] [TRACE] t=3420004us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=19762us
+[16:57:17.173] [TRACE] t=3439994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=19990us
+[16:57:17.173] [TRACE] t=3450000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50000us
+[16:57:17.173] [TRACE] t=3459996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=20002us
+[16:57:17.173] [TRACE] t=3479995us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19999us
+[16:57:17.286] [TRACE] t=3500007us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50007us
+[16:57:17.286] [TRACE] t=3500249us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20254us
+[16:57:17.286] [TRACE] t=3519994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=19745us
+[16:57:17.286] [TRACE] t=3539995us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20001us
+[16:57:17.286] [TRACE] t=3550003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49996us
+[16:57:17.286] [TRACE] t=3559991us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19996us
+[16:57:17.286] [TRACE] t=3579999us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20008us
+[16:57:17.388] [TRACE] t=3600007us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50004us
+[16:57:17.388] [TRACE] t=3600251us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20252us
+[16:57:17.388] [TRACE] t=3619996us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19745us
+[16:57:17.388] [TRACE] t=3639998us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20002us
+[16:57:17.388] [TRACE] t=3650004us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49997us
+[16:57:17.388] [TRACE] t=3659992us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19994us
+[16:57:17.388] [TRACE] t=3680000us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20008us
+[16:57:17.388] [TRACE] t=3699998us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:17.490] [TRACE] t=3700238us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=20238us
+[16:57:17.490] [TRACE] t=3719998us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=19760us
+[16:57:17.490] [TRACE] t=3739994us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=19996us
+[16:57:17.490] [TRACE] t=3749996us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:17.490] [TRACE] t=3759998us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20004us
+[16:57:17.491] [TRACE] t=3779993us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19995us
+[16:57:17.491] [TRACE] t=3800001us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:17.608] [TRACE] t=3800243us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=20250us
+[16:57:17.608] [TRACE] t=3819997us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=19754us
+[16:57:17.608] [TRACE] t=3839992us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=19995us
+[16:57:17.608] [TRACE] t=3849999us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:17.608] [TRACE] t=3859997us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20005us
+[16:57:17.608] [TRACE] t=3879997us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20000us
+[16:57:17.608] [TRACE] t=3900004us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:17.608] [TRACE] t=3900248us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=20251us
+[16:57:17.608] [TRACE] t=3920002us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19754us
+[16:57:17.722] [TRACE] t=3939994us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19992us
+[16:57:17.722] [TRACE] t=3950000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49996us
+[16:57:17.722] [TRACE] t=3960002us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20008us
+[16:57:17.722] [TRACE] t=3979994us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19992us
+[16:57:17.722] [TRACE] t=4000000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50000us
+[16:57:17.723] [TRACE] t=4000242us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20248us
+[16:57:17.723] [TRACE] t=4019996us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19754us
+[16:57:17.838] [TRACE] t=4039995us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=19999us
+[16:57:17.838] [TRACE] t=4050001us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50001us
+[16:57:17.838] [TRACE] t=4060003us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20008us
+[16:57:17.838] [TRACE] t=4080003us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20000us
+[16:57:17.838] [TRACE] t=4100005us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50004us
+[16:57:17.838] [TRACE] t=4100245us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=20242us
+[16:57:17.838] [TRACE] t=4119989us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=19744us
+[16:57:17.838] [TRACE] t=4139987us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=19998us
+[16:57:17.838] [TRACE] t=4150007us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50002us
+[16:57:17.940] [TRACE] t=4159993us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20006us
+[16:57:17.940] [TRACE] t=4179994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20001us
+[16:57:17.940] [TRACE] t=4200000us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49993us
+[16:57:17.940] [TRACE] t=4200244us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=20250us
+[16:57:17.940] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:57:17.940] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-8us
+[16:57:17.940] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:17.940] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:17.940] [TRACE] t=4219992us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19748us
+[16:57:17.940] [TRACE] t=4239994us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20002us
+[16:57:17.940] [TRACE] t=4250002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50002us
+[16:57:18.041] [TRACE] t=4259988us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19994us
+[16:57:18.041] [TRACE] t=4280000us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20012us
+[16:57:18.041] [TRACE] t=4300008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:18.041] [TRACE] t=4300250us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=20250us
+[16:57:18.041] [TRACE] t=4319995us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=19745us
+[16:57:18.041] [TRACE] t=4339991us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19996us
+[16:57:18.041] [TRACE] t=4350003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49995us
+[16:57:18.141] [TRACE] t=4359989us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=19998us
+[16:57:18.141] [TRACE] t=4380001us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20012us
+[16:57:18.141] [TRACE] t=4400009us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:18.141] [TRACE] t=4400255us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=20254us
+[16:57:18.141] [TRACE] t=4419993us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19738us
+[16:57:18.141] [TRACE] t=4439993us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=20000us
+[16:57:18.141] [TRACE] t=4450003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:18.242] [TRACE] t=4459992us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=19999us
+[16:57:18.242] [TRACE] t=4480002us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20010us
+[16:57:18.242] [TRACE] t=4499998us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49995us
+[16:57:18.242] [TRACE] t=4500242us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=20240us
+[16:57:18.242] [TRACE] t=4520000us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19758us
+[16:57:18.242] [TRACE] t=4539998us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19998us
+[16:57:18.242] [TRACE] t=4550008us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50010us
+[16:57:18.357] [TRACE] t=4559995us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=19997us
+[16:57:18.357] [TRACE] t=4579990us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=19995us
+[16:57:18.357] [TRACE] t=4600002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49994us
+[16:57:18.357] [TRACE] t=4600249us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=20259us
+[16:57:18.357] [TRACE] t=4619989us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=19740us
+[16:57:18.357] [TRACE] t=4640001us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=20012us
+[16:57:18.357] [TRACE] t=4649997us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49995us
+[16:57:18.357] [TRACE] t=4659995us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19994us
+[16:57:18.457] [TRACE] t=4679993us CAN1<- 0x0A2 8 12 34 00 00 00 00 08 00 dt=19998us
+[16:57:18.457] [TRACE] t=4700003us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50006us
+[16:57:18.457] [TRACE] t=4700249us CAN1<- 0x0A2 8 12 34 00 00 00 00 09 00 dt=20256us
+[16:57:18.457] [TRACE] t=4719995us CAN1<- 0x0A2 8 12 34 00 00 00 00 0A 00 dt=19746us
+[16:57:18.457] [TRACE] t=4739994us CAN1<- 0x0A2 8 12 34 00 00 00 00 0B 00 dt=19999us
+[16:57:18.457] [TRACE] t=4750002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49999us
+[16:57:18.457] [TRACE] t=4759996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0C 00 dt=20002us
+[16:57:18.559] [TRACE] t=4779996us CAN1<- 0x0A2 8 12 34 00 00 00 00 0D 00 dt=20000us
+[16:57:18.559] [TRACE] t=4800002us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50000us
+[16:57:18.559] [TRACE] t=4800246us CAN1<- 0x0A2 8 12 34 00 00 00 00 0E 00 dt=20250us
+[16:57:18.559] [TRACE] t=4820002us CAN1<- 0x0A2 8 12 34 00 00 00 00 0F 00 dt=19756us
+[16:57:18.559] [TRACE] t=4839996us CAN1<- 0x0A2 8 12 34 00 00 00 00 00 00 dt=19994us
+[16:57:18.559] [TRACE] t=4850004us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50002us
+[16:57:18.559] [TRACE] t=4859990us CAN1<- 0x0A2 8 12 34 00 00 00 00 01 00 dt=19994us
+[16:57:18.672] [TRACE] t=4879991us CAN1<- 0x0A2 8 12 34 00 00 00 00 02 00 dt=20001us
+[16:57:18.672] [TRACE] t=4900009us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=50005us
+[16:57:18.672] [TRACE] t=4900251us CAN1<- 0x0A2 8 12 34 00 00 00 00 03 00 dt=20260us
+[16:57:18.672] [TRACE] t=4919997us CAN1<- 0x0A2 8 12 34 00 00 00 00 04 00 dt=19746us
+[16:57:18.672] [TRACE] t=4940001us CAN1<- 0x0A2 8 12 34 00 00 00 00 05 00 dt=20004us
+[16:57:18.672] [TRACE] t=4950007us CAN2<- 0x012 8 12 34 46 00 00 00 00 CE dt=49998us
+[16:57:18.672] [TRACE] t=4959991us CAN1<- 0x0A2 8 12 34 00 00 00 00 06 00 dt=19990us
+[16:57:18.672] [TRACE] t=4979989us CAN1<- 0x0A2 8 12 34 00 00 00 00 07 00 dt=19998us
+[16:57:18.672] >>> TRACE OFF
+[16:57:18.773] TRACE OFF
+[16:57:18.773] [OK] TRACE OFF dropped=0
+[16:57:18.991] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:57:18.991] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:57:18.991] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:18.991] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:19.957] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:57:19.957] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:19.957] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:19.957] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:20.924] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:57:20.925] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:57:20.925] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:20.925] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:21.757] >>> STATUS
+[16:57:21.859] STATUS
+[16:57:21.859] [STATUS] uptime=137s crc_fault=OFF
+[16:57:21.859] [STATUS] CAN1 state=ACTIVE rx=6874 tx=2763 dropped=0 overrun=2 rejected=0
+[16:57:21.859] [STATUS] CAN1 tx_err=0 bus_err=0 bus_off=0 tec=0 rec=0
+[16:57:21.859] [STATUS] CAN2 state=ACTIVE rx=2760 tx=6876 dropped=0 overrun=0 rejected=0
+[16:57:21.859] [STATUS] CAN2 tx_err=0 bus_err=0 bus_off=0 tec=0 rec=0
+[16:57:21.859] [STATUS] app req_rx=6874 rsp_rx=2760 gaps=3 repeats=1 missed=9
+[16:57:21.859] [STATUS] app sum_err=0 crc_err=122 bad=0 skipped=0
+[16:57:21.859] [STATUS] jitter n=2753 last=-6us min=-13us max=+14us over_1ms=0
+[16:57:21.859] [STATUS] 0x0A2=12 34 ctr=1 0x012=12 34 46 00 00 00 00 CE
+[16:57:21.859] [STATUS] uart tx_err=0 rx_err=0 rx_dropped=0
+[16:57:21.859] [STATUS] trace=OFF dropped=0
+[16:57:21.859] [REC] CAN1 recovery=OK attempts=0/5 recovered=0
+[16:57:21.859] [REC] CAN2 recovery=OK attempts=0/5 recovered=0
+[16:57:21.972] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:57:21.972] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:57:21.972] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:21.972] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:22.942] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:57:22.942] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:57:22.942] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:22.942] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:23.931] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:57:23.931] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:57:23.931] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:23.931] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:25.006] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:57:25.006] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:25.006] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:25.006] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0

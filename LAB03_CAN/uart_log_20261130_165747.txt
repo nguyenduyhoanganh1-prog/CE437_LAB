@@ -1,0 +1,836 @@
+[16:57:48.934] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:57:48.934] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:48.934] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:48.934] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:49.923] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:57:49.923] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:49.923] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:49.923] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:50.908] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:57:50.908] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:50.908] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:50.908] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:51.896] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:57:52.007] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:57:52.007] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:52.007] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:52.901] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:57:52.901] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:57:53.010] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:53.010] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:54.005] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:57:54.005] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:54.005] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:54.005] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:54.898] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:57:55.008] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:55.008] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:55.008] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:55.899] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:57:56.010] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:57:56.010] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:56.010] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:56.906] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:57:56.906] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:56.906] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:57.021] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:57.991] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:57:57.991] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:57.992] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:57.992] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:58.945] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:57:58.945] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:57:58.945] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:58.945] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:57:59.921] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:57:59.921] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:57:59.921] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:57:59.921] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:00.993] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:00.993] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:00.993] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:00.993] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:01.944] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:01.944] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:01.944] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:01.944] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:02.993] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:02.993] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:02.993] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:02.993] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:03.973] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:03.973] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:03.973] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:03.973] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:04.948] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:58:04.948] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:04.948] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:04.948] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:05.904] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:58:05.904] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:58:05.904] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:06.009] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:06.927] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:58:06.927] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:06.927] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:06.927] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:07.961] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:58:07.961] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:58:07.961] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:07.961] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:08.904] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:08.904] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+4us
+[16:58:08.904] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:09.009] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:09.941] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:09.941] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:09.941] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:09.941] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:10.988] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:10.988] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:58:10.988] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:10.988] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:11.955] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:11.955] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+8us
+[16:58:11.955] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:11.955] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:12.923] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:58:12.923] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:12.923] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:12.923] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:13.943] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:58:13.943] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:13.943] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:13.943] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:14.976] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:58:14.976] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:14.976] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:14.976] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:15.962] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:58:15.962] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:15.962] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:15.962] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:16.946] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:16.946] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:16.946] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:16.946] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:17.927] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:17.927] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:17.927] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:17.927] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:18.897] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:19.007] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:19.007] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:19.007] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:19.939] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:19.939] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:19.939] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:19.939] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:20.932] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:58:20.932] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:20.932] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:20.932] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:21.941] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:58:21.941] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:21.941] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:21.941] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:23.008] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:58:23.008] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:23.008] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:23.008] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:23.990] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:58:23.990] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:23.990] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:23.990] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:24.972] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:24.972] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:24.972] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:24.972] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:25.937] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:25.937] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:25.937] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:25.937] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:26.928] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:26.928] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:26.928] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:26.928] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:27.927] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:27.927] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:27.927] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:27.927] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:28.913] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:58:28.913] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:28.913] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:28.913] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:29.896] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:58:30.004] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+8us
+[16:58:30.004] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:30.004] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:30.982] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:58:30.982] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:30.982] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:30.982] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:31.971] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:58:31.971] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:31.971] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:31.971] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:32.959] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:32.959] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:32.959] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:32.959] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:33.944] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:33.944] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:33.944] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:33.944] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:34.936] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:34.936] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:34.936] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:34.936] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:35.928] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:35.928] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:35.928] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:35.928] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:36.914] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:58:36.914] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:36.914] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:36.914] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:37.906] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:58:37.906] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:37.906] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:38.016] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:38.905] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:58:38.906] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:58:38.906] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:39.016] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:39.898] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:58:40.008] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:40.008] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:40.008] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:40.993] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:40.993] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+10us
+[16:58:40.993] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:40.993] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:41.961] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:41.961] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:41.961] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:41.961] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:42.944] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:42.944] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:42.944] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:42.944] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:43.931] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:43.931] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:43.931] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:43.931] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:44.916] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:58:44.916] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:44.916] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:44.917] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:45.901] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:58:45.901] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:46.010] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:46.010] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:46.991] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:58:46.991] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:46.991] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:46.991] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:47.970] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:58:47.970] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:47.970] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:47.970] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:48.957] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:48.957] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:48.957] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:48.957] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:49.941] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:49.941] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:49.941] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:49.941] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:50.926] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:50.927] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:50.927] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:50.927] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:51.908] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:51.908] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:51.908] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:51.908] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:52.998] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:58:52.998] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:52.998] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:52.998] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:53.994] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:58:53.994] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:53.994] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:53.994] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:54.976] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:58:54.976] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:54.976] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:54.976] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:55.962] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:58:55.962] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:55.962] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:55.962] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:56.960] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:58:56.960] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:58:56.960] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:56.960] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:57.959] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:58:57.959] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:57.959] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:57.959] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:58.941] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:58:58.941] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:58.941] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:58.941] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:58:59.922] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:58:59.922] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:58:59.922] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:58:59.922] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:00.905] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:59:00.905] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:00.905] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:01.013] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:01.996] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:59:01.996] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:01.996] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:01.996] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:02.983] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:59:02.983] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:02.983] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:02.983] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:03.966] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:59:03.966] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:59:03.966] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:03.966] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:04.950] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:59:04.950] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:04.950] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:04.950] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:05.937] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:59:05.937] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:05.937] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:05.937] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:06.926] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:59:06.926] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:59:06.926] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:06.926] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:07.918] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:59:07.918] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:07.918] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:07.918] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:08.914] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:59:08.914] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:08.914] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:08.914] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:09.910] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:59:09.910] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:09.910] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:09.910] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:10.898] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:59:11.008] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+12us
+[16:59:11.008] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:11.008] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:11.999] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:59:11.999] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:11.999] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:11.999] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:12.996] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:59:12.996] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:12.996] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:12.996] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:13.987] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:59:13.987] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:13.987] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:13.987] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:14.983] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:59:14.983] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:14.983] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:14.983] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:15.978] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:59:15.978] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+2us
+[16:59:15.978] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:15.978] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:16.975] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:59:16.975] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:16.975] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:16.975] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:17.976] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:59:17.976] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:17.976] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:17.976] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:18.973] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:59:18.973] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:18.973] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:18.973] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:19.971] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:59:19.971] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:19.971] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:19.971] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:20.971] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:59:20.971] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:20.971] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:20.971] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:21.969] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:59:21.969] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:21.969] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:21.969] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:22.964] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:59:22.964] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:22.964] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:22.964] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:23.962] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:59:23.962] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:23.962] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:23.962] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:24.956] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:59:24.956] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:24.956] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:24.956] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:25.954] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x0 gap=OK
+[16:59:25.954] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:25.954] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:25.954] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:26.952] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x2 gap=OK
+[16:59:26.952] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:26.952] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:26.952] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:27.949] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x4 gap=OK
+[16:59:27.949] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:27.949] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:27.949] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:28.936] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x6 gap=OK
+[16:59:28.936] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:28.936] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:28.936] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:29.922] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x8 gap=OK
+[16:59:29.922] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:29.923] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:29.923] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:30.910] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:59:30.910] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=+0us
+[16:59:30.910] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:30.910] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:31.894] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xC gap=OK
+[16:59:32.003] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-2us
+[16:59:32.003] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:32.003] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:32.983] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xE gap=OK
+[16:59:32.983] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-6us
+[16:59:32.983] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:32.983] [STAT] rx_err=0 tx_err=0 overrun=2 bus_off=0
+[16:59:33.640] [BUS] CAN2 state=BUS-OFF tec=248 rec=0
+[16:59:33.640] [BUS] CAN1 state=PASSIVE tec=128 rec=0
+[16:59:33.750] [REC] CAN2 recovery=WAITING attempts=0/5 recovered=0
+[16:59:33.750] [EVT] timeout 0x0A2=YES 0x012=NO
+[16:59:33.750] [REC] CAN2 recovery=WAITING attempts=1/5 recovered=0
+[16:59:33.859] [EVT] timeout 0x0A2=NO 0x012=NO
+[16:59:33.859] [BUS] CAN1 state=ACTIVE tec=127 rec=0
+[16:59:33.859] [BUS] CAN2 state=ACTIVE tec=0 rec=0
+[16:59:33.859] [REC] CAN2 recovery=OK attempts=1/5 recovered=1
+[16:59:33.859] [BUS] CAN2 state=BUS-OFF tec=248 rec=0
+[16:59:33.859] [REC] CAN2 recovery=WAITING attempts=1/5 recovered=1
+[16:59:33.859] [BUS] CAN1 state=PASSIVE tec=134 rec=0
+[16:59:33.968] [EVT] timeout 0x0A2=YES 0x012=NO
+[16:59:33.968] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0x5 gap=OK TIMEOUT
+[16:59:33.968] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-17300us
+[16:59:33.968] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:33.968] [STAT] rx_err=1 tx_err=1362 overrun=2 bus_off=3
+[16:59:34.077] [REC] CAN2 recovery=WAITING attempts=2/5 recovered=1
+[16:59:34.077] [EVT] timeout 0x0A2=NO 0x012=NO
+[16:59:34.077] [BUS] CAN2 state=ACTIVE tec=0 rec=0
+[16:59:34.077] [REC] CAN2 recovery=OK attempts=2/5 recovered=2
+[16:59:34.297] [BUS] CAN2 state=BUS-OFF tec=248 rec=0
+[16:59:34.297] [REC] CAN2 recovery=WAITING attempts=2/5 recovered=2
+[16:59:34.406] [EVT] timeout 0x0A2=YES 0x012=NO
+[16:59:34.516] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:34.516] [EVT] timeout 0x0A2=YES 0x012=YES
+[16:59:34.735] [REC] CAN2 recovery=WAITING attempts=3/5 recovered=2
+[16:59:34.952] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK TIMEOUT
+[16:59:34.952] [TX] CAN1 id=0x012 STOPPED
+[16:59:34.952] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:34.952] [STAT] rx_err=5 tx_err=6354 overrun=2 bus_off=6
+[16:59:35.501] [REC] CAN2 recovery=WAITING attempts=4/5 recovered=2
+[16:59:35.939] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK TIMEOUT
+[16:59:35.939] [TX] CAN1 id=0x012 STOPPED
+[16:59:35.939] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:35.939] [STAT] rx_err=19 tx_err=13650 overrun=2 bus_off=7
+[16:59:36.920] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xF gap=OK TIMEOUT
+[16:59:36.920] [TX] CAN1 id=0x012 STOPPED
+[16:59:36.920] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:36.920] [STAT] rx_err=19 tx_err=21168 overrun=2 bus_off=7
+[16:59:37.138] [REC] CAN2 recovery=WAITING attempts=5/5 recovered=2
+[16:59:37.138] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:37.138] [EVT] timeout 0x0A2=NO 0x012=NO
+[16:59:37.138] [BUS] CAN2 state=ACTIVE tec=0 rec=0
+[16:59:37.138] [REC] CAN2 recovery=OK attempts=5/5 recovered=3
+[16:59:37.138] [BUS] CAN1 state=ACTIVE tec=127 rec=0
+[16:59:37.910] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xA gap=OK
+[16:59:37.910] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-8us
+[16:59:37.910] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:37.910] [STAT] rx_err=19 tx_err=22412 overrun=2 bus_off=8
+[16:59:38.894] [BUS] CAN1 state=PASSIVE tec=132 rec=0
+[16:59:38.894] [BUS] CAN2 state=BUS-OFF tec=248 rec=0
+[16:59:39.003] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK
+[16:59:39.003] [TX] CAN1 id=0x012 cycle=50ms b2=0x46 crc=0xCE jitter=-4us
+[16:59:39.003] [ACK] CAN2 id=0x012 sum=OK crc=OK app=OK
+[16:59:39.003] [STAT] rx_err=19 tx_err=22480 overrun=2 bus_off=9
+[16:59:39.003] [REC] CAN2 recovery=GAVE-UP attempts=5/5 recovered=3
+[16:59:39.003] [EVT] timeout 0x0A2=YES 0x012=NO
+[16:59:39.110] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:39.110] [EVT] timeout 0x0A2=YES 0x012=YES
+[16:59:39.986] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:39.986] [TX] CAN1 id=0x012 STOPPED
+[16:59:39.986] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:39.986] [STAT] rx_err=20 tx_err=29928 overrun=2 bus_off=9
+[16:59:40.969] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:40.969] [TX] CAN1 id=0x012 STOPPED
+[16:59:40.969] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:40.969] [STAT] rx_err=20 tx_err=37448 overrun=2 bus_off=9
+[16:59:41.952] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:41.952] [TX] CAN1 id=0x012 STOPPED
+[16:59:41.952] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:41.952] [STAT] rx_err=20 tx_err=44966 overrun=2 bus_off=9
+[16:59:42.937] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:42.937] [TX] CAN1 id=0x012 STOPPED
+[16:59:42.937] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:42.937] [STAT] rx_err=20 tx_err=52486 overrun=2 bus_off=9
+[16:59:43.920] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:43.920] [TX] CAN1 id=0x012 STOPPED
+[16:59:43.920] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:43.920] [STAT] rx_err=20 tx_err=60004 overrun=2 bus_off=9
+[16:59:44.907] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:44.907] [TX] CAN1 id=0x012 STOPPED
+[16:59:44.907] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:44.907] [STAT] rx_err=20 tx_err=67522 overrun=2 bus_off=9
+[16:59:45.902] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:45.902] [TX] CAN1 id=0x012 STOPPED
+[16:59:45.902] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:46.012] [STAT] rx_err=20 tx_err=75042 overrun=2 bus_off=9
+[16:59:46.997] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:46.997] [TX] CAN1 id=0x012 STOPPED
+[16:59:46.997] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:46.997] [STAT] rx_err=20 tx_err=82560 overrun=2 bus_off=9
+[16:59:47.981] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:47.981] [TX] CAN1 id=0x012 STOPPED
+[16:59:47.981] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:47.981] [STAT] rx_err=20 tx_err=90080 overrun=2 bus_off=9
+[16:59:48.969] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:48.969] [TX] CAN1 id=0x012 STOPPED
+[16:59:48.969] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:48.969] [STAT] rx_err=20 tx_err=97598 overrun=2 bus_off=9
+[16:59:49.954] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:49.954] [TX] CAN1 id=0x012 STOPPED
+[16:59:49.954] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:49.954] [STAT] rx_err=20 tx_err=105116 overrun=2 bus_off=9
+[16:59:50.956] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:50.956] [TX] CAN1 id=0x012 STOPPED
+[16:59:50.956] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:50.956] [STAT] rx_err=20 tx_err=112636 overrun=2 bus_off=9
+[16:59:51.953] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:51.953] [TX] CAN1 id=0x012 STOPPED
+[16:59:51.953] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:51.953] [STAT] rx_err=20 tx_err=120154 overrun=2 bus_off=9
+[16:59:52.958] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:52.958] [TX] CAN1 id=0x012 STOPPED
+[16:59:52.958] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:52.958] [STAT] rx_err=20 tx_err=127674 overrun=2 bus_off=9
+[16:59:53.958] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:53.958] [TX] CAN1 id=0x012 STOPPED
+[16:59:53.958] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:53.958] [STAT] rx_err=20 tx_err=135192 overrun=2 bus_off=9
+[16:59:54.931] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:54.931] [TX] CAN1 id=0x012 STOPPED
+[16:59:54.931] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:54.931] [STAT] rx_err=20 tx_err=142710 overrun=2 bus_off=9
+[16:59:55.975] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:55.975] [TX] CAN1 id=0x012 STOPPED
+[16:59:55.975] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:55.975] [STAT] rx_err=20 tx_err=150230 overrun=2 bus_off=9
+[16:59:56.947] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:56.947] [TX] CAN1 id=0x012 STOPPED
+[16:59:56.947] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:56.947] [STAT] rx_err=20 tx_err=157748 overrun=2 bus_off=9
+[16:59:57.929] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:57.929] [TX] CAN1 id=0x012 STOPPED
+[16:59:57.929] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:57.929] [STAT] rx_err=20 tx_err=165268 overrun=2 bus_off=9
+[16:59:58.898] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:58.898] [TX] CAN1 id=0x012 STOPPED
+[16:59:59.007] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:59.007] [STAT] rx_err=20 tx_err=172786 overrun=2 bus_off=9
+[16:59:59.995] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[16:59:59.995] [TX] CAN1 id=0x012 STOPPED
+[16:59:59.995] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[16:59:59.995] [STAT] rx_err=20 tx_err=180304 overrun=2 bus_off=9
+[17:00:00.945] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:00.945] [TX] CAN1 id=0x012 STOPPED
+[17:00:00.945] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:00.945] [STAT] rx_err=20 tx_err=187824 overrun=2 bus_off=9
+[17:00:01.982] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:01.982] [TX] CAN1 id=0x012 STOPPED
+[17:00:01.982] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:01.982] [STAT] rx_err=20 tx_err=195342 overrun=2 bus_off=9
+[17:00:02.914] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:02.914] [TX] CAN1 id=0x012 STOPPED
+[17:00:02.914] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:02.914] [STAT] rx_err=20 tx_err=202862 overrun=2 bus_off=9
+[17:00:03.907] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:03.907] [TX] CAN1 id=0x012 STOPPED
+[17:00:03.907] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:03.907] [STAT] rx_err=20 tx_err=210380 overrun=2 bus_off=9
+[17:00:04.976] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:04.976] [TX] CAN1 id=0x012 STOPPED
+[17:00:04.976] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:04.976] [STAT] rx_err=20 tx_err=217898 overrun=2 bus_off=9
+[17:00:05.931] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:05.931] [TX] CAN1 id=0x012 STOPPED
+[17:00:05.931] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:05.931] [STAT] rx_err=20 tx_err=225418 overrun=2 bus_off=9
+[17:00:06.897] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:06.897] [TX] CAN1 id=0x012 STOPPED
+[17:00:06.998] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:06.998] [STAT] rx_err=20 tx_err=232936 overrun=2 bus_off=9
+[17:00:07.961] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:07.961] [TX] CAN1 id=0x012 STOPPED
+[17:00:07.961] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:07.961] [STAT] rx_err=20 tx_err=240456 overrun=2 bus_off=9
+[17:00:08.949] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:08.949] [TX] CAN1 id=0x012 STOPPED
+[17:00:08.949] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:08.949] [STAT] rx_err=20 tx_err=247974 overrun=2 bus_off=9
+[17:00:09.951] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:09.951] [TX] CAN1 id=0x012 STOPPED
+[17:00:09.951] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:09.951] [STAT] rx_err=20 tx_err=255492 overrun=2 bus_off=9
+[17:00:10.966] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:10.966] [TX] CAN1 id=0x012 STOPPED
+[17:00:10.967] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:10.967] [STAT] rx_err=20 tx_err=263012 overrun=2 bus_off=9
+[17:00:11.970] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:11.970] [TX] CAN1 id=0x012 STOPPED
+[17:00:11.970] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:11.970] [STAT] rx_err=20 tx_err=270530 overrun=2 bus_off=9
+[17:00:12.952] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:12.952] [TX] CAN1 id=0x012 STOPPED
+[17:00:12.952] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:12.952] [STAT] rx_err=20 tx_err=278050 overrun=2 bus_off=9
+[17:00:13.932] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:13.932] [TX] CAN1 id=0x012 STOPPED
+[17:00:13.932] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:13.932] [STAT] rx_err=20 tx_err=285568 overrun=2 bus_off=9
+[17:00:14.932] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:14.932] [TX] CAN1 id=0x012 STOPPED
+[17:00:14.932] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:14.932] [STAT] rx_err=20 tx_err=293086 overrun=2 bus_off=9
+[17:00:15.935] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:15.935] [TX] CAN1 id=0x012 STOPPED
+[17:00:15.935] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:15.935] [STAT] rx_err=20 tx_err=300606 overrun=2 bus_off=9
+[17:00:16.937] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:16.937] [TX] CAN1 id=0x012 STOPPED
+[17:00:16.937] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:16.937] [STAT] rx_err=20 tx_err=308124 overrun=2 bus_off=9
+[17:00:17.923] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:17.923] [TX] CAN1 id=0x012 STOPPED
+[17:00:17.923] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:17.923] [STAT] rx_err=20 tx_err=315644 overrun=2 bus_off=9
+[17:00:18.915] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:18.915] [TX] CAN1 id=0x012 STOPPED
+[17:00:18.915] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:18.915] [STAT] rx_err=20 tx_err=323162 overrun=2 bus_off=9
+[17:00:19.968] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:19.968] [TX] CAN1 id=0x012 STOPPED
+[17:00:19.969] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:19.969] [STAT] rx_err=20 tx_err=330680 overrun=2 bus_off=9
+[17:00:20.934] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:20.934] [TX] CAN1 id=0x012 STOPPED
+[17:00:20.934] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:20.934] [STAT] rx_err=20 tx_err=338200 overrun=2 bus_off=9
+[17:00:21.897] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:21.897] [TX] CAN1 id=0x012 STOPPED
+[17:00:22.002] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:22.002] [STAT] rx_err=20 tx_err=345718 overrun=2 bus_off=9
+[17:00:22.949] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:22.949] [TX] CAN1 id=0x012 STOPPED
+[17:00:22.949] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:22.949] [STAT] rx_err=20 tx_err=353238 overrun=2 bus_off=9
+[17:00:23.915] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:23.915] [TX] CAN1 id=0x012 STOPPED
+[17:00:23.915] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:23.915] [STAT] rx_err=20 tx_err=360756 overrun=2 bus_off=9
+[17:00:24.909] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:24.909] [TX] CAN1 id=0x012 STOPPED
+[17:00:24.909] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:24.909] [STAT] rx_err=20 tx_err=368274 overrun=2 bus_off=9
+[17:00:25.901] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:25.901] [TX] CAN1 id=0x012 STOPPED
+[17:00:25.901] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:26.015] [STAT] rx_err=20 tx_err=375794 overrun=2 bus_off=9
+[17:00:26.967] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:26.967] [TX] CAN1 id=0x012 STOPPED
+[17:00:26.968] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:26.968] [STAT] rx_err=20 tx_err=383312 overrun=2 bus_off=9
+[17:00:27.915] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:27.915] [TX] CAN1 id=0x012 STOPPED
+[17:00:27.915] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:27.915] [STAT] rx_err=20 tx_err=390832 overrun=2 bus_off=9
+[17:00:28.986] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:28.986] [TX] CAN1 id=0x012 STOPPED
+[17:00:28.986] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:28.986] [STAT] rx_err=20 tx_err=398350 overrun=2 bus_off=9
+[17:00:29.933] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:29.933] [TX] CAN1 id=0x012 STOPPED
+[17:00:29.933] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:29.933] [STAT] rx_err=20 tx_err=405868 overrun=2 bus_off=9
+[17:00:30.902] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:30.902] [TX] CAN1 id=0x012 STOPPED
+[17:00:30.902] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:31.017] [STAT] rx_err=20 tx_err=413388 overrun=2 bus_off=9
+[17:00:31.993] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:31.993] [TX] CAN1 id=0x012 STOPPED
+[17:00:31.993] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:31.993] [STAT] rx_err=20 tx_err=420906 overrun=2 bus_off=9
+[17:00:32.981] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:32.981] [TX] CAN1 id=0x012 STOPPED
+[17:00:32.981] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:32.981] [STAT] rx_err=20 tx_err=428426 overrun=2 bus_off=9
+[17:00:33.937] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:33.937] [TX] CAN1 id=0x012 STOPPED
+[17:00:33.937] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:33.937] [STAT] rx_err=20 tx_err=435944 overrun=2 bus_off=9
+[17:00:34.985] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:34.985] [TX] CAN1 id=0x012 STOPPED
+[17:00:34.985] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:34.985] [STAT] rx_err=20 tx_err=443462 overrun=2 bus_off=9
+[17:00:35.934] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:35.934] [TX] CAN1 id=0x012 STOPPED
+[17:00:35.934] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:35.934] [STAT] rx_err=20 tx_err=450982 overrun=2 bus_off=9
+[17:00:36.985] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:36.985] [TX] CAN1 id=0x012 STOPPED
+[17:00:36.985] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:36.985] [STAT] rx_err=20 tx_err=458500 overrun=2 bus_off=9
+[17:00:37.948] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:37.948] [TX] CAN1 id=0x012 STOPPED
+[17:00:37.948] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:37.948] [STAT] rx_err=20 tx_err=466020 overrun=2 bus_off=9
+[17:00:38.999] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:38.999] [TX] CAN1 id=0x012 STOPPED
+[17:00:38.999] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:38.999] [STAT] rx_err=20 tx_err=473538 overrun=2 bus_off=9
+[17:00:39.951] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:39.951] [TX] CAN1 id=0x012 STOPPED
+[17:00:39.951] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:39.951] [STAT] rx_err=20 tx_err=481056 overrun=2 bus_off=9
+[17:00:40.985] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:40.985] [TX] CAN1 id=0x012 STOPPED
+[17:00:40.985] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:40.985] [STAT] rx_err=20 tx_err=488576 overrun=2 bus_off=9
+[17:00:41.991] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:41.991] [TX] CAN1 id=0x012 STOPPED
+[17:00:41.991] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:41.991] [STAT] rx_err=20 tx_err=496094 overrun=2 bus_off=9
+[17:00:42.976] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:42.976] [TX] CAN1 id=0x012 STOPPED
+[17:00:42.976] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:42.976] [STAT] rx_err=20 tx_err=503614 overrun=2 bus_off=9
+[17:00:43.932] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:43.932] [TX] CAN1 id=0x012 STOPPED
+[17:00:43.932] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:43.932] [STAT] rx_err=20 tx_err=511132 overrun=2 bus_off=9
+[17:00:44.912] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:44.912] [TX] CAN1 id=0x012 STOPPED
+[17:00:44.912] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:44.912] [STAT] rx_err=20 tx_err=518650 overrun=2 bus_off=9
+[17:00:45.993] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:45.993] [TX] CAN1 id=0x012 STOPPED
+[17:00:45.993] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:45.993] [STAT] rx_err=20 tx_err=526170 overrun=2 bus_off=9
+[17:00:46.963] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:46.963] [TX] CAN1 id=0x012 STOPPED
+[17:00:46.963] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:46.963] [STAT] rx_err=20 tx_err=533688 overrun=2 bus_off=9
+[17:00:47.966] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:47.966] [TX] CAN1 id=0x012 STOPPED
+[17:00:47.966] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:47.966] [STAT] rx_err=20 tx_err=541207 overrun=2 bus_off=9
+[17:00:48.984] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:48.984] [TX] CAN1 id=0x012 STOPPED
+[17:00:48.984] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:48.984] [STAT] rx_err=20 tx_err=548726 overrun=2 bus_off=9
+[17:00:49.964] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:49.964] [TX] CAN1 id=0x012 STOPPED
+[17:00:49.964] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:49.964] [STAT] rx_err=20 tx_err=556244 overrun=2 bus_off=9
+[17:00:50.917] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:50.917] [TX] CAN1 id=0x012 STOPPED
+[17:00:50.917] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:50.918] [STAT] rx_err=20 tx_err=563764 overrun=2 bus_off=9
+[17:00:51.999] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:51.999] [TX] CAN1 id=0x012 STOPPED
+[17:00:51.999] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:51.999] [STAT] rx_err=20 tx_err=571282 overrun=2 bus_off=9
+[17:00:52.983] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:52.983] [TX] CAN1 id=0x012 STOPPED
+[17:00:52.983] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:52.983] [STAT] rx_err=20 tx_err=578802 overrun=2 bus_off=9
+[17:00:53.968] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:53.968] [TX] CAN1 id=0x012 STOPPED
+[17:00:53.968] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:53.968] [STAT] rx_err=20 tx_err=586320 overrun=2 bus_off=9
+[17:00:54.935] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:54.935] [TX] CAN1 id=0x012 STOPPED
+[17:00:54.935] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:54.935] [STAT] rx_err=20 tx_err=593838 overrun=2 bus_off=9
+[17:00:55.935] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:55.935] [TX] CAN1 id=0x012 STOPPED
+[17:00:55.935] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:55.935] [STAT] rx_err=20 tx_err=601358 overrun=2 bus_off=9
+[17:00:56.914] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:56.914] [TX] CAN1 id=0x012 STOPPED
+[17:00:56.914] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:56.914] [STAT] rx_err=20 tx_err=608876 overrun=2 bus_off=9
+[17:00:57.992] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:57.992] [TX] CAN1 id=0x012 STOPPED
+[17:00:57.992] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:57.992] [STAT] rx_err=20 tx_err=616396 overrun=2 bus_off=9
+[17:00:58.965] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:58.965] [TX] CAN1 id=0x012 STOPPED
+[17:00:58.965] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:58.965] [STAT] rx_err=20 tx_err=623914 overrun=2 bus_off=9
+[17:00:59.949] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:00:59.949] [TX] CAN1 id=0x012 STOPPED
+[17:00:59.949] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:00:59.949] [STAT] rx_err=20 tx_err=631432 overrun=2 bus_off=9
+[17:01:00.896] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:00.896] [TX] CAN1 id=0x012 STOPPED
+[17:01:00.998] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:00.998] [STAT] rx_err=20 tx_err=638952 overrun=2 bus_off=9
+[17:01:01.968] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:01.968] [TX] CAN1 id=0x012 STOPPED
+[17:01:01.968] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:01.968] [STAT] rx_err=20 tx_err=646470 overrun=2 bus_off=9
+[17:01:02.956] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:02.956] [TX] CAN1 id=0x012 STOPPED
+[17:01:02.956] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:02.956] [STAT] rx_err=20 tx_err=653988 overrun=2 bus_off=9
+[17:01:03.947] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:03.947] [TX] CAN1 id=0x012 STOPPED
+[17:01:03.947] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:03.947] [STAT] rx_err=20 tx_err=661508 overrun=2 bus_off=9
+[17:01:04.898] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:04.898] [TX] CAN1 id=0x012 STOPPED
+[17:01:04.898] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:05.003] [STAT] rx_err=20 tx_err=669026 overrun=2 bus_off=9
+[17:01:06.001] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:06.001] [TX] CAN1 id=0x012 STOPPED
+[17:01:06.001] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:06.001] [STAT] rx_err=20 tx_err=676546 overrun=2 bus_off=9
+[17:01:06.947] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:06.947] [TX] CAN1 id=0x012 STOPPED
+[17:01:06.947] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:06.947] [STAT] rx_err=20 tx_err=684064 overrun=2 bus_off=9
+[17:01:07.916] [RX] CAN1 id=0x0A2 dlc=8 b0=0x12 b1=0x34 ctr=0xB gap=OK TIMEOUT
+[17:01:07.916] [TX] CAN1 id=0x012 STOPPED
+[17:01:07.916] [ACK] CAN2 id=0x012 sum=- crc=- app=STALE
+[17:01:07.916] [STAT] rx_err=20 tx_err=691582 overrun=2 bus_off=9
