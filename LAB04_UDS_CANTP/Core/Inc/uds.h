@@ -1,7 +1,4 @@
-/**
- * @file  uds.h
- * @brief UDS constants and helpers shared by the client and the server.
- */
+/* UDS constants and helpers shared by the client and the server. */
 #ifndef UDS_H
 #define UDS_H
 
@@ -20,10 +17,8 @@
 #define UDS_DID_HEADER_SIZE (3U) /* SID and DID. */
 #define UDS_SUB_HEADER_SIZE (2U) /* SID and sub-function. */
 
-/**
- * Standard negative response codes. The basic lab keeps the ECU silent on
- * errors, so they only appear in the log, as the reason for the silence.
- */
+/* Standard negative response codes. The basic lab keeps the ECU silent on
+ * errors, so they only appear in the log, as the reason for the silence. */
 typedef enum {
     UDS_NRC_NONE = 0x00,
     UDS_NRC_SERVICE_NOT_SUPPORTED = 0x11,
@@ -37,16 +32,16 @@ typedef enum {
     UDS_NRC_DELAY_NOT_EXPIRED = 0x37
 } uds_nrc_t;
 
-/** @brief Short English text, for the log. */
+/* Short English text, for the log. */
 const char *uds_nrc_text(uds_nrc_t nrc);
 
-/** @brief Lab rule: K[i] = (S[i] + 1) mod 256. Not a cryptographic algorithm. */
+/* Lab rule: K[i] = (S[i] + 1) mod 256. Not a cryptographic algorithm. */
 void uds_key_from_seed(const uint8_t seed[UDS_SEED_SIZE], uint8_t key[UDS_SEED_SIZE]);
 
-/** @brief Read a 16-bit value sent high byte first. */
+/* Read a 16-bit value sent high byte first. */
 uint16_t uds_get_u16(const uint8_t *bytes);
 
-/** @brief Store a 16-bit value high byte first. */
+/* Store a 16-bit value high byte first. */
 void uds_put_u16(uint8_t *bytes, uint16_t value);
 
 #endif /* UDS_H */

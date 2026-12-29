@@ -1,7 +1,3 @@
-/**
- * @file  can_tp.c
- * @brief CAN Transport Protocol (subset of ISO 15765-2).
- */
 #include "can_tp.h"
 
 #include <string.h>
@@ -51,8 +47,6 @@ static app_error_t send_frame(const can_tp_t *tp, const uint8_t data[CAN_FRAME_D
 {
     return tp->config.send(tp->config.context, data);
 }
-
-/* ---------- Receiver ---------- */
 
 static void ignore_frame(const can_tp_t *tp, can_tp_error_t error)
 {
@@ -247,8 +241,6 @@ static void process_rx(can_tp_t *tp, uint32_t now_ms)
     }
 }
 
-/* ---------- Sender ---------- */
-
 static void fail_tx(can_tp_t *tp, can_tp_error_t error)
 {
     const can_tp_event_t event = {.kind = CAN_TP_EVENT_TX_ERROR,
@@ -430,8 +422,6 @@ static void process_tx(can_tp_t *tp, uint32_t now_ms)
         break;
     }
 }
-
-/* ---------- Public functions ---------- */
 
 app_error_t can_tp_init(can_tp_t *tp, const can_tp_config_t *config)
 {

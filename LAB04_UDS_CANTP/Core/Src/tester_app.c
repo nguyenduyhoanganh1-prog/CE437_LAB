@@ -1,7 +1,3 @@
-/**
- * @file  tester_app.c
- * @brief Tester side (CAN1): turns commands into UDS requests.
- */
 #include "tester_app.h"
 
 #include <string.h>
@@ -39,8 +35,6 @@ static const char *operation_name(operation_t operation)
 
     return names[operation];
 }
-
-/* ---------- Requests ---------- */
 
 static app_error_t start(operation_t operation, const uint8_t *pdu, size_t length, uint32_t now_ms)
 {
@@ -142,8 +136,6 @@ static void send_key(const uint8_t seed[UDS_SEED_SIZE], uint32_t now_ms)
         diag_log("RSP", "SEND KEY could not be started");
     }
 }
-
-/* ---------- Responses ---------- */
 
 /* An old value must not look like a current one after a failed read. */
 static void forget_adc(void)
@@ -257,8 +249,6 @@ static void log_timeout(void)
              diag_log_hex(hex, sizeof(hex), s_tester.client.header, s_tester.client.header_size),
              (unsigned int)DIAG_RESPONSE_ID, (unsigned int)DIAG_RESPONSE_TIMEOUT_MS);
 }
-
-/* ---------- Main loop ---------- */
 
 app_error_t tester_app_init(bool auto_read, uint32_t now_ms)
 {

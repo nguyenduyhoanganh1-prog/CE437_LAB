@@ -1,7 +1,3 @@
-/**
- * @file  uds_server.c
- * @brief UDS dispatcher of the ECU: services 0x22, 0x27 and 0x2E.
- */
 #include "uds_server.h"
 
 #include <string.h>

@@ -1,7 +1,3 @@
-/**
- * @file  console_format.c
- * @brief Text of every log line.
- */
 #include "console_format.h"
 
 #include <stdarg.h>
@@ -308,8 +304,6 @@ size_t console_format_trace(char *buffer, size_t size, const can_trace_entry_t *
                        (unsigned int)d[3], (unsigned int)d[4], (unsigned int)d[5],
                        (unsigned int)d[6], (unsigned int)d[7], ul(entry->delta_us));
 }
-
-/* ---------- STATUS reply ---------- */
 
 static size_t status_node_traffic(char *buffer, size_t size, const console_data_t *data,
                                   can_port_node_t node)

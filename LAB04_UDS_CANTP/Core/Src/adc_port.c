@@ -1,7 +1,3 @@
-/**
- * @file  adc_port.c
- * @brief One ADC1 conversion on demand.
- */
 #include "adc_port.h"
 
 #include <stddef.h>

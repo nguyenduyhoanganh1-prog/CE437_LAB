@@ -1,7 +1,3 @@
-/**
- * @file  board.c
- * @brief Reset cause, LEDs, key, watchdog and the jump into an image.
- */
 #include "board.h"
 
 #include "main.h"

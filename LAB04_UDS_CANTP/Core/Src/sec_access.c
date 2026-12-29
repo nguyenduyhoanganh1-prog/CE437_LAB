@@ -1,7 +1,3 @@
-/**
- * @file  sec_access.c
- * @brief SecurityAccess state machine of the ECU.
- */
 #include "sec_access.h"
 
 #include <string.h>

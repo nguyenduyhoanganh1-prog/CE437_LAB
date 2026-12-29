@@ -1,7 +1,3 @@
-/**
- * @file  bus_monitor.c
- * @brief Logs CAN errors when they change, and the counters every 10 s.
- */
 #include "bus_monitor.h"
 
 #include "app_timing.h"

@@ -1,9 +1,3 @@
-/**
- * @file  sample_queue.c
- * @brief Single-producer / single-consumer queue of ADC blocks.
- *
- * Free-running indices: (head - tail) is the fill level, also after a wrap.
- */
 #include "sample_queue.h"
 
 #include <stdatomic.h>

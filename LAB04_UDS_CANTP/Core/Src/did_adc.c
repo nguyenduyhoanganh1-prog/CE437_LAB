@@ -1,7 +1,3 @@
-/**
- * @file  did_adc.c
- * @brief Data record of DID F001: ADC value and its rating.
- */
 #include "did_adc.h"
 
 #include "uds.h"

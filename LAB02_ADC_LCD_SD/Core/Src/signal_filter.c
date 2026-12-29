@@ -1,7 +1,3 @@
-/**
- * @file  signal_filter.c
- * @brief Moving average, ADC code -> millivolts, LOW / OK / HIGH with hysteresis.
- */
 #include "signal_filter.h"
 
 #include <stddef.h>

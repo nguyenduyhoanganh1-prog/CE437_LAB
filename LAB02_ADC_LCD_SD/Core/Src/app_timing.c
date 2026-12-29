@@ -1,10 +1,3 @@
-/**
- * @file  app_timing.c
- * @brief Non-blocking periodic scheduling.
- *
- * All time differences use unsigned subtraction, which stays correct when the
- * tick wraps around.
- */
 #include "app_timing.h"
 
 #include <stddef.h>

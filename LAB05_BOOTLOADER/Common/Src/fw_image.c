@@ -1,7 +1,3 @@
-/**
- * @file  fw_image.c
- * @brief All checks before an image may run.
- */
 #include "fw_image.h"
 
 #include <stddef.h>

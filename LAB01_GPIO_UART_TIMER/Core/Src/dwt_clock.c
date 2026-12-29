@@ -1,7 +1,3 @@
-/**
- * @file  dwt_clock.c
- * @brief CPU cycle counter based on the Cortex-M4 DWT unit.
- */
 #include "dwt_clock.h"
 
 #include "main.h"

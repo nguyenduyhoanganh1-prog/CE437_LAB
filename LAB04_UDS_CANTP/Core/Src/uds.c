@@ -1,7 +1,3 @@
-/**
- * @file  uds.c
- * @brief UDS helpers shared by the client and the server.
- */
 #include "uds.h"
 
 #include <stddef.h>

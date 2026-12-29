@@ -1,10 +1,3 @@
-/**
- * @file  app_timing.c
- * @brief Non-blocking periodic scheduling and period jitter statistics.
- *
- * All time differences use unsigned subtraction, which stays correct when the
- * tick or the cycle counter wraps around.
- */
 #include "app_timing.h"
 
 #include <stddef.h>

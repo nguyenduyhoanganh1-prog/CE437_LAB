@@ -1,7 +1,3 @@
-/**
- * @file  ecu_app.c
- * @brief ECU side (CAN2): runs the UDS server and answers on the bus.
- */
 #include "ecu_app.h"
 
 #include <stdbool.h>

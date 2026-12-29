@@ -1,11 +1,3 @@
-/**
- * @file  frame_queue.c
- * @brief Lock-free single-producer single-consumer CAN frame queue.
- *
- * head and tail run freely from 0 to 255 and are masked only when indexing, so
- * (head - tail) is always the fill level and all slots can be used. Each index
- * has one writer, so no interrupt masking is needed on a single-core MCU.
- */
 #include "frame_queue.h"
 
 #include <stdatomic.h>

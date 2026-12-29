@@ -1,7 +1,3 @@
-/**
- * @file  lcd_graph.c
- * @brief Two curves of 160 points, 0..3300 mV, in the lower part of the LCD.
- */
 #include "lcd_graph.h"
 
 #include <string.h>

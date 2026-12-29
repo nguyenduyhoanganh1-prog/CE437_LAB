@@ -1,11 +1,3 @@
-/**
- * @file  uart_port.c
- * @brief Non-blocking USART1: buffered DMA transmit, interrupt receive.
- *
- * Both buffers are rings with free-running indices: (head - tail) is the fill
- * level. TX: the main loop writes head, the interrupt writes tail. RX: the
- * interrupt writes head, the main loop writes tail.
- */
 #include "uart_port.h"
 
 #include <stdatomic.h>
@@ -153,8 +145,6 @@ app_error_t uart_port_get_stats(uart_port_stats_t *stats)
     __set_PRIMASK(primask);
     return APP_OK;
 }
-
-/* ---------- HAL callbacks (interrupt context) ---------- */
 
 static void rearm_reception(void)
 {

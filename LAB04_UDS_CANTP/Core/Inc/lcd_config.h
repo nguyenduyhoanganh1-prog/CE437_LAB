@@ -1,7 +1,4 @@
-/**
- * @file  lcd_config.h
- * @brief The settings that depend on the LCD module and how it is mounted.
- */
+/* The settings that depend on the LCD module and how it is mounted. */
 #ifndef LCD_CONFIG_H
 #define LCD_CONFIG_H
 

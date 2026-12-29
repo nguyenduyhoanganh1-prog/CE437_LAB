@@ -1,7 +1,3 @@
-/**
- * @file  lab2_app.c
- * @brief Lab 2 application: samples -> filter -> record -> LCD, CSV and UART.
- */
 #include "lab2_app.h"
 
 #include <stddef.h>
@@ -66,8 +62,6 @@ void lab2_app_init(uint32_t now_ms)
     (void)periodic_init(&s_data_timer, DATA_PERIOD_MS, now_ms);
     (void)periodic_init(&s_status_timer, STATUS_PERIOD_MS, now_ms);
 }
-
-/* ---------- Processing of the samples ---------- */
 
 static void rate_channel(uint32_t index, uint16_t raw, record_channel_t *result)
 {
@@ -150,8 +144,6 @@ static void process_block(const sample_block_t *block, uint32_t now_ms)
         }
     }
 }
-
-/* ---------- Reports ---------- */
 
 static const char *storage_text(storage_state_t state)
 {
@@ -268,8 +260,6 @@ void lab2_app_process(uint32_t now_ms)
         lab2_app_log_status();
     }
 }
-
-/* ---------- Settings ---------- */
 
 bool lab2_app_get_record(record_t *record)
 {

@@ -1,12 +1,9 @@
-/**
- * @file  cli_parser.h
- * @brief Line assembly and command parsing. Pure logic, no hardware.
+/* Line assembly and command parsing. Pure logic, no hardware.
  *
  * Commands (not case sensitive):
  *   HELP | READ <did> | WRITE MID|LEFT|RIGHT | WRITE HEX <12 hex digits>
  *   SECURE [BAD] | LOCK | STATUS | AUTO ON|OFF | RAW <hex bytes>
- *   TEST SN|DROP | RECOVER | NRC ON|OFF
- */
+ *   TEST SN|DROP | RECOVER | NRC ON|OFF */
 #ifndef CLI_PARSER_H
 #define CLI_PARSER_H
 
@@ -21,12 +18,12 @@
 #define CLI_LINE_SIZE ((CAN_TP_PDU_MAX * 3U) + 8U)
 
 typedef enum {
-    CLI_LINE_PENDING = 0, /**< Line not finished yet. */
-    CLI_LINE_READY,       /**< text holds a complete line. */
-    CLI_LINE_TOO_LONG     /**< Line ended but did not fit; it was discarded. */
+    CLI_LINE_PENDING = 0,
+    CLI_LINE_READY,
+    CLI_LINE_TOO_LONG
 } cli_line_status_t;
 
-/** Zero-initialize before first use. */
+/* Zero-initialize before first use. */
 typedef struct {
     char text[CLI_LINE_SIZE];
     uint8_t length;
@@ -46,32 +43,26 @@ typedef enum {
     CLI_TEST_SN,
     CLI_TEST_DROP,
     CLI_RECOVER,
-    CLI_NRC, /**< Extension: ECU sends negative responses (enable) or stays silent. */
-    CLI_ERR_UNKNOWN, /**< Unknown command word. */
-    CLI_ERR_ARGS,    /**< Missing, extra or unknown argument. */
-    CLI_ERR_VALUE    /**< Not hexadecimal, or the wrong number of digits. */
+    CLI_NRC,
+    CLI_ERR_UNKNOWN,
+    CLI_ERR_ARGS,
+    CLI_ERR_VALUE
 } cli_kind_t;
 
 typedef struct {
     cli_kind_t kind;
-    uint16_t did;                 /**< CLI_READ. */
-    uint8_t data[CAN_TP_PDU_MAX]; /**< CLI_WRITE: six bytes. CLI_RAW: length bytes. */
+    uint16_t did;
+    uint8_t data[CAN_TP_PDU_MAX];
     uint8_t length;
-    bool enable; /**< CLI_AUTO, CLI_NRC: on. CLI_SECURE: use a wrong key. */
+    bool enable;
 } cli_command_t;
 
-/**
- * @brief Add one received byte. CR or LF ends a line, backspace deletes.
+/* Add one received byte. CR or LF ends a line, backspace deletes.
  *
- * After CLI_LINE_READY the text stays valid until the next call.
- */
+ * After CLI_LINE_READY the text stays valid until the next call. */
 cli_line_status_t cli_line_feed(cli_line_t *line, uint8_t byte);
 
-/**
- * @brief Parse one NUL-terminated line. Syntax problems are reported in kind.
- *
- * @return APP_OK, or APP_ERR_PARAM on NULL.
- */
+/* Parse one NUL-terminated line. Syntax problems are reported in kind. */
 app_error_t cli_parse(const char *text, cli_command_t *command);
 
 #endif /* CLI_PARSER_H */

@@ -1,6 +1,4 @@
-/**
- * @file  button.h
- * @brief Debounce and short / double / hold detection for one push button.
+/* Debounce and short / double / hold detection for one push button.
  *
  * Pure logic: the caller samples the pin once per millisecond, so the module
  * needs no HAL and is tested on a PC.
@@ -9,8 +7,7 @@
  *                    |                    |
  *                  500 ms               press
  *                    v                    v
- *                  HOLDING <-500 ms- SECOND_PRESSED -release-> DOUBLE
- */
+ *                  HOLDING <-500 ms- SECOND_PRESSED -release-> DOUBLE */
 #ifndef BUTTON_H
 #define BUTTON_H
 
@@ -26,8 +23,8 @@ typedef enum {
     BUTTON_EVENT_NONE = 0,
     BUTTON_EVENT_SHORT,
     BUTTON_EVENT_DOUBLE,
-    BUTTON_EVENT_HOLD,    /**< At 500 ms and then every 200 ms while held. */
-    BUTTON_EVENT_HOLD_END /**< Released after a hold. */
+    BUTTON_EVENT_HOLD,
+    BUTTON_EVENT_HOLD_END
 } button_event_t;
 
 typedef enum {
@@ -40,25 +37,21 @@ typedef enum {
 
 typedef struct {
     button_state_t state;
-    bool candidate;        /**< Level seen in the newest samples. */
-    bool stable;           /**< Debounced level, true = pressed. */
-    uint8_t stable_count;  /**< Samples in a row equal to candidate. */
-    uint16_t timer_ms;     /**< Time in the present state. */
-    uint32_t raw_edges;    /**< Level changes before debouncing. */
-    uint32_t presses;      /**< Accepted presses after debouncing. */
+    bool candidate;
+    bool stable;
+    uint8_t stable_count;
+    uint16_t timer_ms;
+    uint32_t raw_edges;
+    uint32_t presses;
 } button_t;
 
-/** @brief Start with the button released. */
+/* Start with the button released. */
 void button_init(button_t *button);
 
-/**
- * @brief Process one sample. Call exactly once per millisecond.
- *
- * @param pressed Raw level, already converted to true = pressed.
- */
+/* Process one sample. Call exactly once per millisecond. */
 button_event_t button_update(button_t *button, bool pressed);
 
-/** @brief Text for the log. */
+/* Text for the log. */
 const char *button_event_name(button_event_t event);
 
 #endif /* BUTTON_H */

@@ -1,7 +1,3 @@
-/**
- * @file  display_port.c
- * @brief Content of the LCD: header, values of both channels, storage, graph.
- */
 #include "display_port.h"
 
 #include <stdio.h>

@@ -1,7 +1,3 @@
-/**
- * @file  adc_port.c
- * @brief ADC1, started by TIM2 TRGO, read by circular DMA.
- */
 #include "adc_port.h"
 
 #include <stdbool.h>
@@ -53,8 +49,6 @@ uint32_t adc_port_errors(void)
 {
     return s_errors;
 }
-
-/* ---------- HAL callbacks (interrupt context) ---------- */
 
 static void take_block(const uint16_t *samples)
 {

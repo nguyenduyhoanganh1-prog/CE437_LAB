@@ -1,7 +1,3 @@
-/**
- * @file  record.c
- * @brief CSV form of the processed measurement.
- */
 #include "record.h"
 
 #include <stdio.h>

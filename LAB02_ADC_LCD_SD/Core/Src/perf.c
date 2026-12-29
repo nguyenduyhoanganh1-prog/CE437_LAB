@@ -1,7 +1,3 @@
-/**
- * @file  perf.c
- * @brief Execution time of the parts of the program, in CPU cycles (DWT).
- */
 #include "perf.h"
 
 #include <stddef.h>

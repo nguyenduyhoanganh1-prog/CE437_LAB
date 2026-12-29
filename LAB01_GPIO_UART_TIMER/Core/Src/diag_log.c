@@ -1,7 +1,3 @@
-/**
- * @file  diag_log.c
- * @brief UART log lines with a millisecond time stamp.
- */
 #include "diag_log.h"
 
 #include <stdarg.h>

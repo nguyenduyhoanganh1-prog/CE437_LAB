@@ -1,7 +1,3 @@
-/**
- * @file  selftest.c
- * @brief Decides whether this image is fit to be confirmed.
- */
 #include "selftest.h"
 
 #include <stddef.h>

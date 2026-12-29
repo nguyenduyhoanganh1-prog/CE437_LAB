@@ -1,10 +1,3 @@
-/**
- * @file  rtt_term.c
- * @brief Terminal over the debug probe (SEGGER RTT layout).
- *
- * Only the main loop calls this module, so no critical section is needed: the
- * other party is the debug probe, which reads and writes the RAM directly.
- */
 #include "rtt_term.h"
 
 #include <string.h>

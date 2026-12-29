@@ -1,13 +1,3 @@
-/**
- * @file  lcd_panel.c
- * @brief Waveshare 2.8inch Resistive Touch LCD, 320 x 240, landscape, RGB565.
- *
- * Origin of the register values:
- *   ST7789   the sequence of Adafruit_ST7789.cpp (MIT licence); everything else
- *            keeps the reset value of the controller.
- *   HX8347D  the Waveshare/Seeed sequence in prenticedavid/Waveshare_HX8347D_kbv
- *            (LGPL 2.1). Gamma and voltages belong to the glass; do not change.
- */
 #include "lcd_panel.h"
 
 #include <stdbool.h>
@@ -161,8 +151,6 @@ static app_error_t hx8347d_set_window(const lcd_area_t *area)
     return result;
 }
 
-/* ---------- Start-up ---------- */
-
 /* A tick can be almost over when the pause starts, so ask for one more. */
 static bool pause_is_over(uint32_t pause_ms, uint32_t now_ms)
 {
@@ -246,8 +234,6 @@ lcd_panel_state_t lcd_panel_process(uint32_t now_ms)
         return LCD_PANEL_FAILED;
     }
 }
-
-/* ---------- Drawing ---------- */
 
 static bool area_is_valid(const lcd_area_t *area)
 {

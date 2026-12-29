@@ -1,7 +1,3 @@
-/**
- * @file  metadata.c
- * @brief Journal of the boot metadata in two Flash sectors.
- */
 #include "metadata.h"
 
 #include <stddef.h>

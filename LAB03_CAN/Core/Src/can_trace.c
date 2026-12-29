@@ -1,9 +1,3 @@
-/**
- * @file  can_trace.c
- * @brief Records received frames with a microsecond time.
- *
- * Used from the main loop only, so no interrupt protection is needed.
- */
 #include "can_trace.h"
 
 #include <stddef.h>

@@ -1,7 +1,3 @@
-/**
- * @file  uds_client.c
- * @brief Tester side of UDS: one request, one response, one timeout.
- */
 #include "uds_client.h"
 
 #include <string.h>

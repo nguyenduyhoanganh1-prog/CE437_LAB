@@ -1,10 +1,3 @@
-/**
- * @file  crc8_j1850.c
- * @brief CRC-8 SAE J1850, bitwise implementation.
- *
- * Bitwise is used instead of a 256-byte lookup table: only 7 bytes are
- * processed per frame, so clarity matters more than speed here.
- */
 #include "crc8_j1850.h"
 
 #define CRC8_J1850_POLY    (0x1DU)

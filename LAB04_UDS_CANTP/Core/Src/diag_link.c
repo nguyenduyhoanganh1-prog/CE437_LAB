@@ -1,7 +1,3 @@
-/**
- * @file  diag_link.c
- * @brief Connects both CAN controllers with one CanTp instance each.
- */
 #include "diag_link.h"
 
 #include <stdbool.h>
@@ -43,8 +39,6 @@ static link_t s_links[CAN_PORT_NODE_COUNT];
 static diag_link_fault_t s_fault;
 static diag_link_progress_t s_progress;
 static uint32_t s_now_ms; /* Time of the current call, for the CanTp callbacks. */
-
-/* ---------- CanTp callbacks ---------- */
 
 static bool fault_applies(const link_t *link, const can_frame_t *frame)
 {
@@ -193,8 +187,6 @@ static void on_tp_event(void *context, const can_tp_event_t *event)
     track_progress(link, event);
     link->handler(event, s_now_ms);
 }
-
-/* ---------- Main loop ---------- */
 
 /* A frame that nobody acknowledges stays in the mailbox and is repeated by the
  * hardware. Withdraw it, or an old request would reach the ECU much later. The

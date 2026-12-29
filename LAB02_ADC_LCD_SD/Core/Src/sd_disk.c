@@ -1,7 +1,3 @@
-/**
- * @file  sd_disk.c
- * @brief FatFs disk driver for the SDIO card with a time limit on every wait.
- */
 #include "sd_disk.h"
 
 #include <stdbool.h>

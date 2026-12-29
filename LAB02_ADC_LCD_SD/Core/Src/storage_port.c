@@ -1,7 +1,3 @@
-/**
- * @file  storage_port.c
- * @brief CSV file 0:/ADC_LOG.CSV on the microSD card (FatFs).
- */
 #include "storage_port.h"
 
 #include <stdbool.h>

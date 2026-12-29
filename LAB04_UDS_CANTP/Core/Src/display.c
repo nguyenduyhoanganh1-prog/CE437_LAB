@@ -1,7 +1,3 @@
-/**
- * @file  display.c
- * @brief Content of the LCD: ADC, F002, security state and CanTp progress.
- */
 #include "display.h"
 
 #include <stdbool.h>

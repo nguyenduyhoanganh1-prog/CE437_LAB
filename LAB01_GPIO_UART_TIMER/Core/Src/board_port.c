@@ -1,7 +1,3 @@
-/**
- * @file  board_port.c
- * @brief Hardware layer of Lab 1: 1 ms tick (TIM3), buttons, LEDs, PWM (TIM2_CH2).
- */
 #include "board_port.h"
 
 #include "main.h"

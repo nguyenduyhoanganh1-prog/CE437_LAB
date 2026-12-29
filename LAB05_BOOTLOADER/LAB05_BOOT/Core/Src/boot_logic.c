@@ -1,7 +1,3 @@
-/**
- * @file  boot_logic.c
- * @brief Which image starts?
- */
 #include "boot_logic.h"
 
 #include <stddef.h>

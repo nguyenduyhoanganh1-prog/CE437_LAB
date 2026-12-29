@@ -1,7 +1,3 @@
-/**
- * @file  can_frames.c
- * @brief Packing, unpacking and checking of the Lab 3 CAN frames.
- */
 #include "can_frames.h"
 
 #include <stddef.h>

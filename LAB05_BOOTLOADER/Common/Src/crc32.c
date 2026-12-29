@@ -1,7 +1,3 @@
-/**
- * @file  crc32.c
- * @brief CRC-32 (IEEE 802.3, reflected), four bits per step: 64 bytes of table.
- */
 #include "crc32.h"
 
 #define NIBBLE_BITS (4U)

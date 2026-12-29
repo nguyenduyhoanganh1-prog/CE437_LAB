@@ -1,7 +1,3 @@
-/**
- * @file  lcd_port.c
- * @brief SPI1 and control lines of the LCD.
- */
 #include "lcd_port.h"
 
 #include "spi.h"

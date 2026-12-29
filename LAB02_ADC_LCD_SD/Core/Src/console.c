@@ -1,7 +1,3 @@
-/**
- * @file  console.c
- * @brief Commands typed in the UART terminal, one per line.
- */
 #include "console.h"
 
 #include <ctype.h>

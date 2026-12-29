@@ -1,7 +1,3 @@
-/**
- * @file  update_manager.c
- * @brief Receives an image into the free slot and moves it through the states.
- */
 #include "update_manager.h"
 
 #include <stddef.h>

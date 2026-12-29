@@ -1,7 +1,3 @@
-/**
- * @file  console.c
- * @brief UART console: reads commands, starts Tester transactions, prints state.
- */
 #include "console.h"
 
 #include <stddef.h>
@@ -76,8 +72,6 @@ static void print_status(uint32_t now_ms)
              (unsigned long)uart.tx_errors, (unsigned long)diag_log_dropped(),
              (unsigned long)rtt_term_dropped());
 }
-
-/* ---------- Commands ---------- */
 
 /* Commands that start a transaction on the bus. False for any other command. */
 static bool execute_request(const cli_command_t *command, uint32_t now_ms)
@@ -200,8 +194,6 @@ static void echo(uint8_t byte, uint8_t length_before, cli_line_status_t status)
         (void)rtt_term_write(text, length);
     }
 }
-
-/* ---------- Main loop ---------- */
 
 void console_init(void)
 {

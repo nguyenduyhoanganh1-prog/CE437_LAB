@@ -1,7 +1,3 @@
-/**
- * @file  led_effect.c
- * @brief State machine of the four LED effects.
- */
 #include "led_effect.h"
 
 #include <stddef.h>

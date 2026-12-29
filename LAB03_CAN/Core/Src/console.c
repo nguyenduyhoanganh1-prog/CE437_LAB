@@ -1,7 +1,3 @@
-/**
- * @file  console.c
- * @brief UART console: executes commands and writes the log.
- */
 #include "console.h"
 
 #include <stdbool.h>
@@ -158,8 +154,6 @@ app_error_t console_init(uint32_t now_ms)
     start_job(JOB_BOOT);
     return APP_OK;
 }
-
-/* ---------- Commands ---------- */
 
 static void execute_counter_test(app_can_counter_fault_t fault, uint8_t n)
 {
@@ -324,8 +318,6 @@ static void poll_commands(uint32_t now_ms)
     }
 }
 
-/* ---------- Events ---------- */
-
 static bool guard_changed(const snapshot_t *now, can_port_node_t node)
 {
     const can_guard_status_t *a = &now->guard[node];
@@ -373,8 +365,6 @@ static void detect_events(uint32_t now_ms)
     }
     s_console.seen = now;
 }
-
-/* ---------- Output: at most one line per call ---------- */
 
 /* Length 0 means "nothing to send", which counts as done. */
 static bool send_line(const char *line, size_t length)

@@ -1,7 +1,3 @@
-/**
- * @file  lcd_text.c
- * @brief Text screen of 28 x 15 characters on the LCD.
- */
 #include "lcd_text.h"
 
 #include <stddef.h>

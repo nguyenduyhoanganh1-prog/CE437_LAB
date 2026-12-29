@@ -1,7 +1,4 @@
-/**
- * @file  record.h
- * @brief The processed measurement shared by LCD, CSV file and UART log.
- */
+/* The processed measurement shared by LCD, CSV file and UART log. */
 #ifndef RECORD_H
 #define RECORD_H
 
@@ -23,17 +20,13 @@ typedef struct {
     signal_level_t level;
 } record_channel_t;
 
-/** One measurement of both channels, every 100 ms. */
+/* One measurement of both channels, every 100 ms. */
 typedef struct {
     uint32_t t_ms;
     record_channel_t channel[SAMPLE_CHANNELS];
 } record_t;
 
-/**
- * @brief Write one CSV line with line end.
- *
- * @return Length without the final NUL, or 0 if @p size is too small.
- */
+/* Write one CSV line with line end. */
 size_t record_to_csv(const record_t *record, char *line, size_t size);
 
 #endif /* RECORD_H */

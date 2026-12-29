@@ -1,7 +1,3 @@
-/**
- * @file  cli_parser.c
- * @brief Line assembly and command parsing.
- */
 #include "cli_parser.h"
 
 #include <stddef.h>

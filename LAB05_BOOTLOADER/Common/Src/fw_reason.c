@@ -1,7 +1,3 @@
-/**
- * @file  fw_reason.c
- * @brief Texts of the reason codes.
- */
 #include "fw_reason.h"
 
 #include <stdint.h>

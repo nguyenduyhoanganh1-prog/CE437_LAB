@@ -1,7 +1,3 @@
-/**
- * @file  boot_app.c
- * @brief The boot manager.
- */
 #include "boot_app.h"
 
 #include <stdbool.h>

@@ -1,7 +1,3 @@
-/**
- * @file  flash_port.c
- * @brief Erase, write and read the parts of the Flash an update may touch.
- */
 #include "flash_port.h"
 
 #include <stddef.h>

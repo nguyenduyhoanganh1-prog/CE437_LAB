@@ -1,7 +1,3 @@
-/**
- * @file  can_port.c
- * @brief CAN hardware layer for CAN1 and CAN2.
- */
 #include "can_port.h"
 
 #include <stddef.h>
@@ -259,8 +255,6 @@ app_error_t can_port_get_stats(can_port_node_t node, can_port_stats_t *stats)
     stats->bus_off = ((esr & CAN_ESR_BOFF) != 0U);
     return APP_OK;
 }
-
-/* ---------- HAL callbacks (interrupt context) ---------- */
 
 static void on_tx_complete(const CAN_HandleTypeDef *hcan)
 {

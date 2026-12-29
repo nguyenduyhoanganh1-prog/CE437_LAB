@@ -1,7 +1,3 @@
-/**
- * @file  app_can.c
- * @brief Application logic of both CAN nodes. Hardware independent (no HAL).
- */
 #include "app_can.h"
 
 #include <stddef.h>
@@ -103,8 +99,6 @@ static void advance_counter(uint8_t steps)
     s_app.next_request.counter =
         (uint8_t)((s_app.next_request.counter + steps) & CAN_FRAMES_COUNTER_MASK);
 }
-
-/* ---------- Arbitration test ---------- */
 
 static void finish_arbitration(app_can_arb_state_t state)
 {
@@ -211,8 +205,6 @@ static void update_arbitration(uint32_t now_ms)
         run_arbitration(now_ms);
     }
 }
-
-/* ---------- Reception ---------- */
 
 /* CAN1 side: one received 0x0A2. */
 static void handle_request(const can_frame_t *frame, uint32_t now_ms)

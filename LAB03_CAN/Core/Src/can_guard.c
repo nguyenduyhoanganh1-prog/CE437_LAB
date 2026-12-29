@@ -1,7 +1,3 @@
-/**
- * @file  can_guard.c
- * @brief Bounded bus-off recovery for both CAN nodes.
- */
 #include "can_guard.h"
 
 #include <stdbool.h>

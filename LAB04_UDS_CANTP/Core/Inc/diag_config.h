@@ -1,7 +1,4 @@
-/**
- * @file  diag_config.h
- * @brief Every number fixed by the Lab 4 specification, in one place.
- */
+/* Every number fixed by the Lab 4 specification, in one place. */
 #ifndef DIAG_CONFIG_H
 #define DIAG_CONFIG_H
 

@@ -1,7 +1,3 @@
-/**
- * @file  app_main.c
- * @brief Demo application: heartbeat, self-test and reception of the next image.
- */
 #include "app_main.h"
 
 #include <stdbool.h>

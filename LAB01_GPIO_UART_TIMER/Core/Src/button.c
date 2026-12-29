@@ -1,7 +1,3 @@
-/**
- * @file  button.c
- * @brief Debounce and short / double / hold detection for one push button.
- */
 #include "button.h"
 
 #include <stddef.h>

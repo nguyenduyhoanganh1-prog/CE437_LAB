@@ -1,7 +1,3 @@
-/**
- * @file  app_lab1.c
- * @brief Lab 1 application: button events -> LED effect, brightness and period.
- */
 #include "app_lab1.h"
 
 #include <stddef.h>
@@ -59,8 +55,6 @@ static void log_status(void)
              (unsigned long)s_buttons[BOARD_BTN2].raw_edges,
              (unsigned long)s_buttons[BOARD_BTN2].presses, (unsigned long)diag_log_dropped());
 }
-
-/* ---------- Reactions to the buttons ---------- */
 
 static void effect_changed(uint32_t now_ms)
 {
@@ -131,8 +125,6 @@ static void handle_btn2(button_event_t event)
         faster();
     }
 }
-
-/* ---------- Periodic work ---------- */
 
 static void sample_buttons(uint32_t now_ms)
 {

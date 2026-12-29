@@ -1,7 +1,3 @@
-/**
- * @file  update_cli.c
- * @brief Command line of the update protocol.
- */
 #include "update_cli.h"
 
 #include <stddef.h>
@@ -26,8 +22,6 @@ static char s_line[UPDATE_CLI_LINE_SIZE];
 static uint32_t s_length;
 static bool s_too_long;
 static update_cli_extra_t s_extra;
-
-/* ---------- Parsing ---------- */
 
 static uint8_t digit_value(char character)
 {
@@ -114,8 +108,6 @@ static uint32_t split(char *line, char *words[MAX_WORDS])
     }
     return count;
 }
-
-/* ---------- Commands ---------- */
 
 static void syntax_error(const char *command)
 {
@@ -277,8 +269,6 @@ static void execute(char *line, uint32_t now_ms)
         diag_log("UPD", "result=NACK reason=UNKNOWN_COMMAND, type HELP");
     }
 }
-
-/* ---------- Input ---------- */
 
 void update_cli_init(update_cli_extra_t extra)
 {
