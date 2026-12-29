@@ -1,0 +1,109 @@
+# Tests T1 to T8 of the lab sheet, for "update_client.py", command:
+#     :run Tools/session_t1_t8.txt
+# Start with version 1 confirmed in slot A and nothing in slot B. About 4 minutes.
+:note T1 normal start
+RESET
+:wait 4
+INFO
+STATUS
+:wait 1
+
+:note T3 CRC error on the way
+:send images/app_v2 badcrc
+STATUS
+:wait 1
+:note T3 last block missing
+:send images/app_v2 missing
+STATUS
+:wait 1
+ABORT
+:wait 1
+
+:note T4 wrong sequence, wrong offset, too large
+DATA 0 0 00112233
+BEGIN 2 200000 0
+:wait 1
+BEGIN 2 1024 0
+:wait 4
+DATA 0 0 00112233
+:wait 0.5
+DATA 0 0 00112233
+:wait 0.5
+DATA 7 28 00112233
+:wait 0.5
+DATA 1 131072 00112233
+:wait 0.5
+DATA 1 4294967292 00112233
+:wait 0.5
+DATA 1 4 0011223G
+:wait 0.5
+STATUS
+:wait 1
+ABORT
+:wait 1
+
+:note T5 signature stub rejects
+:send images/app_v3_badsig
+STATUS
+:wait 1
+
+:note T6 self-test fails, rollback
+:send images/app_v3_fail
+RESET
+:wait 7
+STATUS
+:wait 1
+:note T6 reset during the reception
+:send images/app_v2 half
+RESET
+:wait 4
+STATUS
+:wait 1
+:note T6 program hangs, watchdog, rollback after 3 attempts
+:send images/app_v3_hang
+RESET
+:wait 60
+STATUS
+:wait 1
+
+:note T2 valid update, T8 STATUS in every state
+STATUS
+:wait 1
+:send images/app_v2 half
+STATUS
+:wait 1
+ABORT
+:wait 1
+:send images/app_v2
+STATUS
+:wait 1
+RESET
+:wait 4
+STATUS
+CONFIRM LAB5
+:wait 1
+STATUS
+INFO
+:wait 1
+RESET
+:wait 4
+
+:note T7 downgrade
+:send images/app_v1
+STATUS
+:wait 1
+
+:note Extra: newest metadata record destroyed
+FAULT META
+:wait 1
+RESET
+:wait 4
+CONFIRM LAB5
+:wait 1
+:note Extra: whole metadata journal destroyed
+FAULT META ALL
+:wait 2
+RESET
+:wait 4
+STATUS
+:wait 1
