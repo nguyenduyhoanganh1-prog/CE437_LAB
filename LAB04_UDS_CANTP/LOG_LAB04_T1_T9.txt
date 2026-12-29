@@ -1,0 +1,1035 @@
+
+===== RTT session 2026-12-21 13:34:02 =====
+  130000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  130000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  140000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  140000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  150000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  150000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  160000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  160000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  170000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  170000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  180000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  180000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  190000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  190000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  200000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  200000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  210000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  210000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  220000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  220000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+uart
+  227923 [ERR] unknown command, type HELP
+  230000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  230000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+uart
+  238038 [ERR] unknown command, type HELP
+  240000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  240000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  250000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  250000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  260000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  260000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  270000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  270000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  280000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  280000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  290000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  290000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  300000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  300000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  310000 [STAT] CAN1 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  310000 [STAT] CAN2 active tx=90 rx=90 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+AUTO OFF
+  316872 [OK] periodic READ off
+SECURE BAD
+  316880 [REQ] REQUEST SEED | UDS=27 01
+  316880 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  316880 [CAN2-RX] SF len=2 pdu=27 01
+  316880 [SEC] Locked -> WaitKey
+  316880 [CAN2-TX] id=7A2 dlc=8 data=06 67 01 0C AE 96 56 55
+  316881 [CAN1-RX] SF len=6 pdu=67 01 0C AE 96 56
+  316881 [RSP] seed=0C AE 96 56 key=0D AF 97 58 (last byte wrong on purpose)
+  316881 [REQ] SEND KEY | UDS=27 02 0D AF 97 58
+  316881 [CAN1-TX] id=712 dlc=8 data=06 27 02 0D AF 97 58 55
+  316881 [CAN2-RX] SF len=6 pdu=27 02 0D AF 97 58
+  316881 [SEC] WaitKey -> Locked
+  316881 [ECU] SID=27 refused: invalid key (NRC 35, not sent)
+  316881 [SEC] lockout, 10000 ms left
+  317031 [RSP] SEND KEY TIMEOUT: no answer to 27 02.. on id=7A2 within 150 ms
+  320000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  320000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  326881 [SEC] lockout over, a new seed may be requested
+  330000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  330000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  340000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  340000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  350000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  350000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  360000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  360000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  370000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  370000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  380000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  380000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  390000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  390000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+SECURELOCK
+  394727 [ERR] unknown command, type HELP
+  400000 [STAT] CAN1 active tx=92 rx=91 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  400000 [STAT] CAN2 active tx=91 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+SECURE BAD
+  409823 [REQ] REQUEST SEED | UDS=27 01
+  409824 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  409824 [CAN2-RX] SF len=2 pdu=27 01
+  409824 [SEC] Locked -> WaitKey
+  409824 [CAN2-TX] id=7A2 dlc=8 data=06 67 01 5C AF 50 6C 55
+  409824 [CAN1-RX] SF len=6 pdu=67 01 5C AF 50 6C
+  409824 [RSP] seed=5C AF 50 6C key=5D B0 51 6E (last byte wrong on purpose)
+  409824 [REQ] SEND KEY | UDS=27 02 5D B0 51 6E
+  409824 [CAN1-TX] id=712 dlc=8 data=06 27 02 5D B0 51 6E 55
+  409825 [CAN2-RX] SF len=6 pdu=27 02 5D B0 51 6E
+  409825 [SEC] WaitKey -> Locked
+  409825 [ECU] SID=27 refused: invalid key (NRC 35, not sent)
+  409825 [SEC] lockout, 10000 ms left
+  409974 [RSP] SEND KEY TIMEOUT: no answer to 27 02.. on id=7A2 within 150 ms
+  410000 [STAT] CAN1 active tx=94 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  410000 [STAT] CAN2 active tx=92 rx=94 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+SECURE
+  413992 [REQ] REQUEST SEED | UDS=27 01
+  413992 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  413992 [CAN2-RX] SF len=2 pdu=27 01
+  413992 [ECU] SID=27 refused: lockout not over (NRC 37, not sent)
+  413992 [SEC] lockout, 5833 ms left
+  414142 [RSP] REQUEST SEED TIMEOUT: no answer to 27 01.. on id=7A2 within 150 ms
+  419825 [SEC] lockout over, a new seed may be requested
+  420000 [STAT] CAN1 active tx=95 rx=92 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  420000 [STAT] CAN2 active tx=92 rx=95 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+LOCK
+  425333 [OK] LOCK, ECU is Locked
+SECURE BAD
+  427690 [REQ] REQUEST SEED | UDS=27 01
+  427690 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  427690 [CAN2-RX] SF len=2 pdu=27 01
+  427690 [SEC] Locked -> WaitKey
+  427690 [CAN2-TX] id=7A2 dlc=8 data=06 67 01 85 42 40 74 55
+  427691 [CAN1-RX] SF len=6 pdu=67 01 85 42 40 74
+  427691 [RSP] seed=85 42 40 74 key=86 43 41 76 (last byte wrong on purpose)
+  427691 [REQ] SEND KEY | UDS=27 02 86 43 41 76
+  427691 [CAN1-TX] id=712 dlc=8 data=06 27 02 86 43 41 76 55
+  427691 [CAN2-RX] SF len=6 pdu=27 02 86 43 41 76
+  427691 [SEC] WaitKey -> Locked
+  427691 [ECU] SID=27 refused: invalid key (NRC 35, not sent)
+  427691 [SEC] lockout, 10000 ms left
+  427841 [RSP] SEND KEY TIMEOUT: no answer to 27 02.. on id=7A2 within 150 ms
+  430000 [STAT] CAN1 active tx=97 rx=93 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  430000 [STAT] CAN2 active tx=93 rx=97 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+SESECURE
+  434036 [ERR] unknown command, type HELP
+  437691 [SEC] lockout over, a new seed may be requested
+SECURE
+  437722 [REQ] REQUEST SEED | UDS=27 01
+  437722 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  437722 [CAN2-RX] SF len=2 pdu=27 01
+  437722 [SEC] Locked -> WaitKey
+  437722 [CAN2-TX] id=7A2 dlc=8 data=06 67 01 36 5B 73 92 55
+  437722 [CAN1-RX] SF len=6 pdu=67 01 36 5B 73 92
+  437722 [RSP] seed=36 5B 73 92 key=37 5C 74 93
+  437722 [REQ] SEND KEY | UDS=27 02 37 5C 74 93
+  437722 [CAN1-TX] id=712 dlc=8 data=06 27 02 37 5C 74 93 55
+  437723 [CAN2-RX] SF len=6 pdu=27 02 37 5C 74 93
+  437723 [SEC] WaitKey -> Unlocked
+  437723 [CAN2-TX] id=7A2 dlc=8 data=02 67 02 55 55 55 55 55
+  437723 [CAN1-RX] SF len=2 pdu=67 02
+  437723 [RSP] key accepted t=1ms
+  440000 [STAT] CAN1 active tx=99 rx=95 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  440000 [STAT] CAN2 active tx=95 rx=99 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+NRC ON
+  444067 [OK] NRC mode on
+READ 1234
+  444067 [REQ] READ | UDS=22 12 34
+  444067 [CAN1-TX] id=712 dlc=8 data=03 22 12 34 55 55 55 55
+  444067 [CAN2-RX] SF len=3 pdu=22 12 34
+  444067 [ECU] SID=22 refused: DID not supported (NRC 31)
+  444067 [ECU] negative response 7F 22 31 sent
+  444067 [CAN2-TX] id=7A2 dlc=8 data=03 7F 22 31 55 55 55 55
+  444067 [CAN1-RX] SF len=3 pdu=7F 22 31
+  444067 [RSP] READ negative response: NRC 31 DID not supported t=0ms
+RAW 22 F0
+  444067 [REQ] RAW | UDS=22 F0
+  444068 [CAN1-TX] id=712 dlc=8 data=02 22 F0 55 55 55 55 55
+  444068 [CAN2-RX] SF len=2 pdu=22 F0
+  444068 [ECU] SID=22 refused: wrong length (NRC 13)
+  444068 [ECU] negative response 7F 22 13 sent
+  444068 [CAN2-TX] id=7A2 dlc=8 data=03 7F 22 13 55 55 55 55
+  444068 [CAN1-RX] SF len=3 pdu=7F 22 13
+  444068 [RSP] RAW negative response: NRC 13 wrong length t=1ms
+WRITE MID
+  444068 [REQ] WRITE | UDS=2E F0 02 00 00 00 00 00 00
+  444069 [CAN1-TX] id=712 dlc=8 data=10 09 2E F0 02 00 00 00
+  444069 [CAN2-RX] FF len=9 got=6/9
+  444069 [CAN2-TX] id=7A2 dlc=8 data=30 08 19 55 55 55 55 55
+  444069 [CAN1-RX] FC fs=0 bs=8 stmin=0x19
+  444069 [CAN1-TX] id=712 dlc=8 data=21 00 00 00 55 55 55 55
+  444069 [CAN2-RX] CF sn=1 got=9/9
+  444069 [CAN2-RX] reassembled len=9 pdu=2E F0 02 00 00 00 00 00 00
+  444069 [ECU] F002 committed = 00 00 00 00 00 00 (ECU Unlocked)
+  444069 [CAN2-TX] id=7A2 dlc=8 data=03 6E F0 02 55 55 55 55
+  444070 [CAN1-RX] SF len=3 pdu=6E F0 02
+  444070 [RSP] WRITE F002 accepted t=2ms
+SECURE BAD
+  444070 [REQ] REQUEST SEED | UDS=27 01
+  444070 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  444070 [CAN2-RX] SF len=2 pdu=27 01
+  444070 [ECU] SID=27 refused: conditions not correct (NRC 22)
+  444070 [ECU] negative response 7F 27 22 sent
+  444070 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 22 55 55 55 55
+  444071 [CAN1-RX] SF len=3 pdu=7F 27 22
+  444071 [RSP] REQUEST SEED negative response: NRC 22 conditions not correct t=1ms
+SECURE
+  444629 [REQ] REQUEST SEED | UDS=27 01
+  444629 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  444629 [CAN2-RX] SF len=2 pdu=27 01
+  444629 [ECU] SID=27 refused: conditions not correct (NRC 22)
+  444629 [ECU] negative response 7F 27 22 sent
+  444629 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 22 55 55 55 55
+  444629 [CAN1-RX] SF len=3 pdu=7F 27 22
+  444629 [RSP] REQUEST SEED negative response: NRC 22 conditions not correct t=0ms
+  450000 [STAT] CAN1 active tx=105 rx=101 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  450000 [STAT] CAN2 active tx=101 rx=105 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+SECURE
+  450859 [REQ] REQUEST SEED | UDS=27 01
+  450859 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  450859 [CAN2-RX] SF len=2 pdu=27 01
+  450859 [ECU] SID=27 refused: conditions not correct (NRC 22)
+  450859 [ECU] negative response 7F 27 22 sent
+  450859 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 22 55 55 55 55
+  450860 [CAN1-RX] SF len=3 pdu=7F 27 22
+  450860 [RSP] REQUEST SEED negative response: NRC 22 conditions not correct t=1ms
+SECURE
+  450863 [REQ] REQUEST SEED | UDS=27 01
+  450863 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  450863 [CAN2-RX] SF len=2 pdu=27 01
+  450863 [ECU] SID=27 refused: conditions not correct (NRC 22)
+  450863 [ECU] negative response 7F 27 22 sent
+  450863 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 22 55 55 55 55
+  450864 [CAN1-RX] SF len=3 pdu=7F 27 22
+  450864 [RSP] REQUEST SEED negative response: NRC 22 conditions not correct t=1ms
+RAW 22 01 02 03 04 05 06
+  450864 [REQ] RAW | UDS=22 01 02 03 04 05 06
+  450864 [CAN1-TX] id=712 dlc=8 data=07 22 01 02 03 04 05 06
+  450864 [CAN2-RX] SF len=7 pdu=22 01 02 03 04 05 06
+  450864 [ECU] SID=22 refused: wrong length (NRC 13)
+  450864 [ECU] negative response 7F 22 13 sent
+  450864 [CAN2-TX] id=7A2 dlc=8 data=03 7F 22 13 55 55 55 55
+  450865 [CAN1-RX] SF len=3 pdu=7F 22 13
+  450865 [RSP] RAW negative response: NRC 13 wrong length t=1ms
+RAW 22 01 02 03 04 05 06 07
+  450865 [REQ] RAW | UDS=22 01 02 03 04 05 06 07
+  450865 [CAN1-TX] id=712 dlc=8 data=10 08 22 01 02 03 04 05
+  450865 [CAN2-RX] FF len=8 got=6/8
+  450865 [CAN2-TX] id=7A2 dlc=8 data=30 08 19 55 55 55 55 55
+  450866 [CAN1-RX] FC fs=0 bs=8 stmin=0x19
+  450866 [CAN1-TX] id=712 dlc=8 data=21 06 07 55 55 55 55 55
+  450866 [CAN2-RX] CF sn=1 got=8/8
+  450866 [CAN2-RX] reassembled len=8 pdu=22 01 02 03 04 05 06 07
+  450866 [ECU] SID=22 refused: wrong length (NRC 13)
+  450866 [ECU] negative response 7F 22 13 sent
+  450866 [CAN2-TX] id=7A2 dlc=8 data=03 7F 22 13 55 55 55 55
+  450866 [CAN1-RX] SF len=3 pdu=7F 22 13
+  450866 [RSP] RAW negative response: NRC 13 wrong length t=1ms
+RAWREAD 1234
+  452489 [ERR] unknown command, type HELP
+  460000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  460000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  470000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  470000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  480000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  480000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  490000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  490000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  500000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  500000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  510000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  510000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  520000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  520000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  530000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  530000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  540000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  540000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  550000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  550000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  560000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  560000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  570000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  570000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  580000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  580000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  590000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  590000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  600000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  600000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  610000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  610000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+
+===== RTT session 2026-12-21 13:40:52 =====
+  620000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  620000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+NRC ON
+  629329 [OK] NRC mode on
+LOCK
+  629751 [SEC] Unlocked -> Locked
+  629751 [OK] LOCK, ECU is Locked
+  630000 [STAT] CAN1 active tx=110 rx=106 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  630000 [STAT] CAN2 active tx=106 rx=110 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+WRITE MID
+  630168 [REQ] WRITE | UDS=2E F0 02 00 00 00 00 00 00
+  630168 [CAN1-TX] id=712 dlc=8 data=10 09 2E F0 02 00 00 00
+  630168 [CAN2-RX] FF len=9 got=6/9
+  630168 [CAN2-TX] id=7A2 dlc=8 data=30 08 19 55 55 55 55 55
+  630169 [CAN1-RX] FC fs=0 bs=8 stmin=0x19
+  630169 [CAN1-TX] id=712 dlc=8 data=21 00 00 00 55 55 55 55
+  630169 [CAN2-RX] CF sn=1 got=9/9
+  630169 [CAN2-RX] reassembled len=9 pdu=2E F0 02 00 00 00 00 00 00
+  630169 [ECU] SID=2E refused: security access denied (NRC 33)
+  630169 [ECU] F002 unchanged = 00 00 00 00 00 00 (ECU Locked)
+  630169 [ECU] negative response 7F 2E 33 sent
+  630169 [CAN2-TX] id=7A2 dlc=8 data=03 7F 2E 33 55 55 55 55
+  630169 [CAN1-RX] SF len=3 pdu=7F 2E 33
+  630169 [RSP] WRITE negative response: NRC 33 security access denied t=1ms
+SECURE BAD
+  630590 [REQ] REQUEST SEED | UDS=27 01
+  630590 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  630590 [CAN2-RX] SF len=2 pdu=27 01
+  630590 [SEC] Locked -> WaitKey
+  630590 [CAN2-TX] id=7A2 dlc=8 data=06 67 01 D8 48 AC 2F 55
+  630591 [CAN1-RX] SF len=6 pdu=67 01 D8 48 AC 2F
+  630591 [RSP] seed=D8 48 AC 2F key=D9 49 AD 31 (last byte wrong on purpose)
+  630591 [REQ] SEND KEY | UDS=27 02 D9 49 AD 31
+  630591 [CAN1-TX] id=712 dlc=8 data=06 27 02 D9 49 AD 31 55
+  630591 [CAN2-RX] SF len=6 pdu=27 02 D9 49 AD 31
+  630591 [SEC] WaitKey -> Locked
+  630591 [ECU] SID=27 refused: invalid key (NRC 35)
+  630591 [SEC] lockout, 10000 ms left
+  630591 [ECU] negative response 7F 27 35 sent
+  630591 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 35 55 55 55 55
+  630591 [CAN1-RX] SF len=3 pdu=7F 27 35
+  630591 [RSP] SEND KEY negative response: NRC 35 invalid key t=0ms
+SECURE
+  631011 [REQ] REQUEST SEED | UDS=27 01
+  631011 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  631011 [CAN2-RX] SF len=2 pdu=27 01
+  631011 [ECU] SID=27 refused: lockout not over (NRC 37)
+  631011 [SEC] lockout, 9580 ms left
+  631011 [ECU] negative response 7F 27 37 sent
+  631011 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 37 55 55 55 55
+  631012 [CAN1-RX] SF len=3 pdu=7F 27 37
+  631012 [RSP] REQUEST SEED negative response: NRC 37 lockout not over t=1ms
+  640000 [STAT] CAN1 active tx=115 rx=111 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  640000 [STAT] CAN2 active tx=111 rx=115 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  640591 [SEC] lockout over, a new seed may be requested
+
+===== RTT session 2026-12-21 13:41:41 =====
+  650000 [STAT] CAN1 active tx=115 rx=111 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  650000 [STAT] CAN2 active tx=111 rx=115 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  660000 [STAT] CAN1 active tx=115 rx=111 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  660000 [STAT] CAN2 active tx=111 rx=115 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  670000 [STAT] CAN1 active tx=115 rx=111 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  670000 [STAT] CAN2 active tx=111 rx=115 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+NRC ON
+  672773 [OK] NRC mode on
+LOCK
+  673193 [OK] LOCK, ECU is Locked
+WRITE MID
+  673606 [REQ] WRITE | UDS=2E F0 02 00 00 00 00 00 00
+  673606 [CAN1-TX] id=712 dlc=8 data=10 09 2E F0 02 00 00 00
+  673607 [CAN2-RX] FF len=9 got=6/9
+  673607 [CAN2-TX] id=7A2 dlc=8 data=30 08 19 55 55 55 55 55
+  673607 [CAN1-RX] FC fs=0 bs=8 stmin=0x19
+  673607 [CAN1-TX] id=712 dlc=8 data=21 00 00 00 55 55 55 55
+  673607 [CAN2-RX] CF sn=1 got=9/9
+  673607 [CAN2-RX] reassembled len=9 pdu=2E F0 02 00 00 00 00 00 00
+  673607 [ECU] SID=2E refused: security access denied (NRC 33)
+  673607 [ECU] F002 unchanged = 00 00 00 00 00 00 (ECU Locked)
+  673607 [ECU] negative response 7F 2E 33 sent
+  673607 [CAN2-TX] id=7A2 dlc=8 data=03 7F 2E 33 55 55 55 55
+  673608 [CAN1-RX] SF len=3 pdu=7F 2E 33
+  673608 [RSP] WRITE negative response: NRC 33 security access denied t=2ms
+SECURE BAD
+  674029 [REQ] REQUEST SEED | UDS=27 01
+  674029 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  674029 [CAN2-RX] SF len=2 pdu=27 01
+  674029 [SEC] Locked -> WaitKey
+  674029 [CAN2-TX] id=7A2 dlc=8 data=06 67 01 65 C6 6F 60 55
+  674029 [CAN1-RX] SF len=6 pdu=67 01 65 C6 6F 60
+  674029 [RSP] seed=65 C6 6F 60 key=66 C7 70 62 (last byte wrong on purpose)
+  674029 [REQ] SEND KEY | UDS=27 02 66 C7 70 62
+  674029 [CAN1-TX] id=712 dlc=8 data=06 27 02 66 C7 70 62 55
+  674030 [CAN2-RX] SF len=6 pdu=27 02 66 C7 70 62
+  674030 [SEC] WaitKey -> Locked
+  674030 [ECU] SID=27 refused: invalid key (NRC 35)
+  674030 [SEC] lockout, 10000 ms left
+  674030 [ECU] negative response 7F 27 35 sent
+  674030 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 35 55 55 55 55
+  674030 [CAN1-RX] SF len=3 pdu=7F 27 35
+  674030 [RSP] SEND KEY negative response: NRC 35 invalid key t=1ms
+SECURE
+  674448 [REQ] REQUEST SEED | UDS=27 01
+  674448 [CAN1-TX] id=712 dlc=8 data=02 27 01 55 55 55 55 55
+  674448 [CAN2-RX] SF len=2 pdu=27 01
+  674448 [ECU] SID=27 refused: lockout not over (NRC 37)
+  674448 [SEC] lockout, 9582 ms left
+  674448 [ECU] negative response 7F 27 37 sent
+  674448 [CAN2-TX] id=7A2 dlc=8 data=03 7F 27 37 55 55 55 55
+  674449 [CAN1-RX] SF len=3 pdu=7F 27 37
+  674449 [RSP] REQUEST SEED negative response: NRC 37 lockout not over t=1ms
+  680000 [STAT] CAN1 active tx=120 rx=116 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  680000 [STAT] CAN2 active tx=116 rx=120 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  684030 [SEC] lockout over, a new seed may be requested
+RAW 22 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D
+  686378 [REQ] RAW | UDS=22 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D
+  686378 [CAN1-TX] id=712 dlc=8 data=10 0E 22 01 02 03 04 05
+  686378 [CAN2-RX] FF len=14 got=6/14
+  686378 [CAN2-TX] id=7A2 dlc=8 data=30 08 19 55 55 55 55 55
+  686378 [CAN1-RX] FC fs=0 bs=8 stmin=0x19
+  686378 [CAN1-TX] id=712 dlc=8 data=21 06 07 08 09 0A 0B 0C
+  686379 [CAN2-RX] CF sn=1 got=13/14
+  686404 [CAN1-TX] id=712 dlc=8 data=22 0D 55 55 55 55 55 55
+  686404 [CAN2-RX] CF sn=2 got=14/14
+  686404 [CAN2-RX] reassembled len=14 pdu=22 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D
+  686404 [ECU] SID=22 refused: wrong length (NRC 13)
+  686404 [ECU] negative response 7F 22 13 sent
+  686404 [CAN2-TX] id=7A2 dlc=8 data=03 7F 22 13 55 55 55 55
+  686404 [CAN1-RX] SF len=3 pdu=7F 22 13
+  686404 [RSP] RAW negative response: NRC 13 wrong length t=26ms
+NRC OFF
+  686802 [OK] NRC mode off
+  690000 [STAT] CAN1 active tx=123 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  690000 [STAT] CAN2 active tx=118 rx=123 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  700000 [STAT] CAN1 active tx=123 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  700000 [STAT] CAN2 active tx=118 rx=123 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  710000 [STAT] CAN1 active tx=123 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  710000 [STAT] CAN2 active tx=118 rx=123 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+READ 1234READ 1234 sau NRC OFF
+  718590 [ERR] wrong arguments, type HELP
+  720000 [STAT] CAN1 active tx=123 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  720000 [STAT] CAN2 active tx=118 rx=123 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+READ 1234 sau NRC OFF
+  729207 [ERR] wrong arguments, type HELP
+  730000 [STAT] CAN1 active tx=123 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  730000 [STAT] CAN2 active tx=118 rx=123 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  740000 [STAT] CAN1 active tx=123 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  740000 [STAT] CAN2 active tx=118 rx=123 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+READ 1234
+  746348 [REQ] READ | UDS=22 12 34
+  746348 [CAN1-TX] id=712 dlc=8 data=03 22 12 34 55 55 55 55
+  746349 [CAN2-RX] SF len=3 pdu=22 12 34
+  746349 [ECU] SID=22 refused: DID not supported (NRC 31, not sent)
+  746498 [RSP] READ TIMEOUT: no answer to 22 12 34.. on id=7A2 within 150 ms
+  750000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  750000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  760000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  760000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  770000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  770000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  780000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  780000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  790000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  790000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  800000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  800000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  810000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  810000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  820000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  820000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  830000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  830000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  840000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  840000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  850000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  850000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  860000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  860000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  870000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  870000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  880000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  880000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  890000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  890000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  900000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  900000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  910000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  910000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  920000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  920000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  930000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  930000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  940000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  940000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  950000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  950000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  960000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  960000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  970000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  970000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  980000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  980000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  990000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+  990000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1000000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1000000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1010000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1010000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1020000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1020000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1030000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1030000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1040000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1040000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1050000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1050000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1060000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1060000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1070000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1070000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1080000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1080000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1090000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1090000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1100000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1100000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1110000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1110000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1120000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1120000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1130000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1130000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1140000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1140000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1150000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1150000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1160000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1160000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1170000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1170000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1180000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1180000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1190000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1190000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1200000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1200000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1210000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1210000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1220000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1220000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1230000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1230000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1240000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1240000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1250000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1250000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1260000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1260000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1270000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1270000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1280000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1280000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1290000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1290000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1300000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1300000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1310000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1310000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1320000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1320000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1330000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1330000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1340000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1340000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1350000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1350000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1360000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1360000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1370000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1370000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1380000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1380000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1390000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1390000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1400000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1400000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1410000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1410000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1420000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1420000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1430000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1430000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1440000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1440000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1450000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1450000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1460000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1460000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1470000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1470000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1480000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1480000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1490000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1490000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1500000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1500000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1510000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1510000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1520000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1520000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1530000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1530000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1540000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1540000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1550000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1550000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1560000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1560000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1570000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1570000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1580000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1580000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1590000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1590000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1600000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1600000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1610000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1610000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1620000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1620000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1630000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1630000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1640000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1640000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1650000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1650000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1660000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1660000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1670000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1670000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1680000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1680000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1690000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1690000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1700000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1700000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1710000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1710000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1720000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1720000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1730000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1730000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1740000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1740000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1750000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1750000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1760000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1760000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1770000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1770000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1780000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1780000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1790000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1790000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1800000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1800000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1810000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1810000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1820000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1820000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1830000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1830000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1840000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1840000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1850000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1850000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1860000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1860000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1870000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1870000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1880000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1880000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1890000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1890000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1900000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1900000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1910000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1910000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1920000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1920000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1930000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1930000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1940000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1940000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1950000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1950000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1960000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1960000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1970000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1970000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1980000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1980000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1990000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 1990000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2000000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2000000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2010000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2010000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2020000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2020000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2030000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2030000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2040000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2040000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2050000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2050000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2060000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2060000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2070000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2070000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2080000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2080000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2090000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2090000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2100000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2100000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2110000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2110000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2120000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2120000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2130000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2130000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2140000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2140000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2150000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2150000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2160000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2160000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2170000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2170000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2180000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2180000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2190000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2190000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2200000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2200000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2210000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2210000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2220000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2220000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2230000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2230000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2240000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2240000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2250000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2250000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2260000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2260000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2270000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2270000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2280000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2280000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2290000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2290000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2300000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2300000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2310000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2310000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2320000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2320000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2330000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2330000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2340000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2340000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2350000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2350000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2360000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2360000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2370000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2370000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2380000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2380000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2390000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2390000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2400000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2400000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2410000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2410000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2420000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2420000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2430000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2430000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2440000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2440000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2450000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2450000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2460000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2460000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2470000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2470000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2480000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2480000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2490000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2490000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2500000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2500000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2510000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2510000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2520000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2520000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2530000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2530000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2540000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2540000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2550000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2550000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2560000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2560000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2570000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2570000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2580000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2580000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2590000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2590000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2600000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2600000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2610000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2610000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2620000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2620000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2630000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2630000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2640000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2640000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2650000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2650000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2660000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2660000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2670000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2670000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2680000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2680000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2690000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2690000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2700000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2700000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2710000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2710000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2720000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2720000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2730000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2730000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2740000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2740000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2750000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2750000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2760000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2760000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2770000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2770000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2780000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2780000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2790000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2790000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2800000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2800000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2810000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2810000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2820000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2820000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2830000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2830000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2840000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2840000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2850000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2850000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2860000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2860000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2870000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2870000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2880000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2880000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2890000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2890000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2900000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2900000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2910000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2910000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2920000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2920000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2930000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2930000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2940000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2940000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2950000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2950000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2960000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2960000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2970000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2970000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2980000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2980000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2990000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 2990000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3000000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3000000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3010000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3010000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3020000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3020000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3030000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3030000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3040000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3040000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3050000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3050000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3060000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3060000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3070000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3070000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3080000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3080000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3090000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3090000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3100000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3100000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3110000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3110000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3120000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3120000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3130000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3130000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3140000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3140000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3150000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3150000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3160000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3160000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3170000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3170000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3180000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3180000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3190000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3190000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3200000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3200000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3210000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3210000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3220000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3220000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3230000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3230000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3240000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3240000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3250000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3250000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3260000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3260000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3270000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3270000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3280000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3280000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3290000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3290000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3300000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3300000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3310000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3310000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3320000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3320000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3330000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3330000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3340000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3340000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3350000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3350000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3360000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3360000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3370000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3370000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3380000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3380000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3390000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3390000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3400000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3400000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3410000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3410000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3420000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3420000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3430000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3430000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3440000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3440000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3450000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3450000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3460000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3460000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3470000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3470000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3480000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3480000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3490000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3490000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3500000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3500000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3510000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3510000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3520000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3520000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3530000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3530000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3540000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3540000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3550000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3550000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3560000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3560000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3570000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3570000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3580000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3580000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3590000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3590000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3600000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3600000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3610000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3610000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3620000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3620000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3630000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3630000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3640000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3640000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3650000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3650000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3660000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3660000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3670000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3670000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3680000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3680000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3690000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3690000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3700000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3700000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3710000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3710000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3720000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3720000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3730000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3730000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3740000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3740000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3750000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3750000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3760000 [STAT] CAN1 active tx=124 rx=118 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
+ 3760000 [STAT] CAN2 active tx=118 rx=124 rejected=0 full=0 overrun=0 tp_err=0 no_ack=0 TEC=0 REC=0 bus-off=0
